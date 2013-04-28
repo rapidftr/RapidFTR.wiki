@@ -61,10 +61,12 @@ https://github.com/rapidftr/RapidFTR/wiki/Install-and-run-RapidFTR-on-OSX
 
 这个命令覆盖了我之前的git，我的git就这样没了。正确的命令应该是sudo mv git-credential-osxkeychain usr\bin 放在和git一个文件夹里面就可以了。
 
-关于public和private key的生成可以参考如下页面
+关于public和private key的生成可以参考如下页面:https://help.github.com/articles/generating-ssh-keys。
 
 
-https://help.github.com/articles/generating-ssh-keys。页面生成之后就可以不用每次push都要输入密码了。
+页面生成之后就可以不用每次push都要输入密码了。
+
+这个链接是教大家如何在github上对一个项目作出贡献的实际步骤，https://help.github.com/articles/fork-a-repo
 
 关于terminal建议大家安装iTerm2,这个软件可以有一些颜色的设置，这样比如git diff这样的命令看起来会稍微好一些。
 
