@@ -19,30 +19,10 @@ In some situations, we may need to install RapidFTR in places where there is no 
 * Windows XP SP3 and above
 * 32-bit (64 bit is not yet supported by some gems, specially ImageMagick)
 
-## In the Sys-Admin machine
+## Creating the Installer
 
-First step is to get all the dependencies (like CouchDB, Ruby, etc), and then to create the offline installer package.
-
-## Download external dependencies
-
-* Download the following setup files (refer to footnote at end of this page for download locations):
-  * RailsInstaller
-  * CouchDB
-  * ImageMagick
-  * Java Development Kit
-  * Google Chrome or Firefox (we don't support Internet Explorer yet)
-
-Copy all these to the CD or USB that you intend to distribute.
-
-## Create the Installer
-
-* To create the installer, you must first install the following software in this order (refer to footnotes at end of this page for download instructions):
-  * RailsInstaller
-  * Windows Imaging Component (wic_x86_enu.exe) (install this only for Windows XP)
-  * DotNet Framework (4.0 for XP, 4.5 for Vista and above)
-  * WiX
-  * Java Development Kit
-  * 7-Zip (make a note where 7za.exe is present)
+* To create the installer, you must have an active internet connection
+* Download and install all the software specified in the Footnotes
 * Rest of the steps are done in a command prompt
 * *Optional* Make sure that third-party gem documentations are not installed, since they take a long time. Some of the "echo" commands may fail, but don't worry, its enough if one of these commands succeeds, and anyways this is an optional step that reduces your download time and doesn't affect the installer:
 ```
@@ -115,23 +95,19 @@ Once the dependencies are downloaded and the installer package is created, they 
 
 ## In the Target Windows NetBook
 
-* First install the following software:
-  * RailsInstaller
-  * CouchDB
-  * ImageMagick
-  * Windows Imaging Component (required only for Windows XP)
-  * DotNet Framework
-  * Java Development Kit
-  * Google Chrome or Firefox
+* Install all the software *EXCEPT* WiX 3.7 (WiX is only for generating the installer, not required during the actual installation)
 * Finally install RapidFTR.msi
 * During the first installation - you will be prompted if you have a CouchDB username/password. Say no - and it will create a default CouchDB username and password
 * During subsequent installations, say "yes" and enter the CouchDB username/password
 
 ## FootNote: Software Download Instructions
 
+*NOTE*: You don't need to install everything in the Netbook. Some of the software here are only for generating the installer. So please read the instructions carefully.
+
 * [RailsInstaller](http://railsinstaller.org) - **IMPORTANT**: Download the **Windows Ruby 1.8** version
 * [CouchDB](http://couchdb.apache.org/) - Download the 1.2.1 Windows version
 * [ImageMagick](http://www.imagemagick.org/script/binary-releases.php) - Download the static, x86 release (e.g. ImageMagick-x.y.z-Q16-x86-static.exe)
+* [NodeJS](http://nodejs.org/download/) - Required for Javascript compilation
 * [DotNet Framework]( http://www.microsoft.com/en-in/download/details.aspx?id=17718) (4.0 for XP SP3, 4.5 for Vista and above)
 * [Java Development Kit]( http://www.oracle.com/technetwork/java/javase/downloads/jdk7-downloads-1880260.html) - Download the JDK release, not the JRE
 * [Windows Imaging Component](http://www.microsoft.com/en-in/download/details.aspx?id=32) - required only for Windows XP, download "wic_x86_enu.exe"
