@@ -6,7 +6,7 @@
 
 ## Server 1.0.0
 
-* [Windows installer](http://ec2-54-224-119-2.compute-1.amazonaws.com:8111/repository/download/bt15/.lastSuccessful/RapidFTR.msi)
+* [Windows installer](http://ec2-54-224-119-2.compute-1.amazonaws.com:8111/repository/download/bt18/.lastSuccessful/RapidFTR.msi)
 
 ### Android 1.0.0+server1.0
 
