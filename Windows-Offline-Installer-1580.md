@@ -52,8 +52,11 @@ echo gem: --no-ri --no-rdoc > "C:\gemrc"
 echo gem: --no-ri --no-rdoc > "C:\Program Files\gemrc"
 echo gem: --no-ri --no-rdoc > "C:\ProgramData\gemrc"
 ```
-* Download RapidFTR code:
+* Download RapidFTR code into C:\RapidFTR.
+  *NOTE*: The installer will *not* be generated if you place this in any other drive.
 ```
+C:
+cd \
 git clone https://github.com/rapidftr/RapidFTR.git
 cd RapidFTR
 ```
