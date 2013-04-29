@@ -59,14 +59,16 @@ cd RapidFTR
 ```
 * Update RubyGems version
 ```
-gem install rubygems-update -v 1.8.25 --install-dir=vendor/windows/ruby/1.8/
+gem install rubygems-update
 update_rubygems
-gem install bundler -v 1.2.5 --install-dir=vendor/windows/ruby/1.8/
+gem install bundler -v 1.2.5
 ```
-* Download the gems:
+* Vendorize the gems for packing into the installer:
 ```
 del Gemfile.lock
 bundle install --path=vendor\bundle
+gem install rubygems-update -v 1.8.25 --install-dir=vendor/windows/ruby/1.8/
+gem install bundler -v 1.2.5 --install-dir=vendor/windows/ruby/1.8/
 ```
 * Compile the assets (NOTE: this may take quite some time)
 ```
