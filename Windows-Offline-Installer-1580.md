@@ -52,16 +52,16 @@ echo gem: --no-ri --no-rdoc > "C:\gemrc"
 echo gem: --no-ri --no-rdoc > "C:\Program Files\gemrc"
 echo gem: --no-ri --no-rdoc > "C:\ProgramData\gemrc"
 ```
-* Update RubyGems version
-```
-gem install rubygems-update -v 1.8.25
-update_rubygems
-gem install bundler -v 1.2.5
-```
 * Download RapidFTR code:
 ```
 git clone https://github.com/rapidftr/RapidFTR.git
 cd RapidFTR
+```
+* Update RubyGems version
+```
+gem install rubygems-update -v 1.8.25 --install-dir=vendor/windows/ruby/1.8/
+update_rubygems
+gem install bundler -v 1.2.5 --install-dir=vendor/windows/ruby/1.8/
 ```
 * Download the gems:
 ```
