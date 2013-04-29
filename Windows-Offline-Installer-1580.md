@@ -59,7 +59,7 @@ cd RapidFTR
 ```
 * Update RubyGems version
 ```
-gem install rubygems-update
+gem install rubygems-update -v 1.8.25
 update_rubygems
 gem install bundler -v 1.2.5
 ```
