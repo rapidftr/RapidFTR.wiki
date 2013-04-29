@@ -90,19 +90,19 @@ msiexec /i RapidFTR.msi /l*v Log.txt
 
 Once the dependencies are downloaded and the installer package is created, they can now be copied over to any medium for distribution.
 
-* Copy all the setup files that were downloaded in the first step
+* Copy all the setup files that were downloaded in the first step **EXCEPT** WiX
 * Copy RapidFTR.msi which was generated in the second step
 
 ## In the Target Windows NetBook
 
-* Install all the software *EXCEPT* WiX 3.7 (WiX is only for generating the installer, not required during the actual installation)
+* Install all the software **EXCEPT** WiX 3.7 (WiX is only for generating the installer, not required during the actual installation)
 * Finally install RapidFTR.msi
 * During the first installation - you will be prompted if you have a CouchDB username/password. Say no - and it will create a default CouchDB username and password
 * During subsequent installations, say "yes" and enter the CouchDB username/password
 
 ## FootNote: Software Download Instructions
 
-*NOTE*: You don't need to install everything in the Netbook. Some of the software here are only for generating the installer. So please read the instructions carefully.
+**NOTE**: WiX 3.7 is required only for generating the installer. Its not required when installing in the NetBook.
 
 * [RailsInstaller](http://railsinstaller.org) - **IMPORTANT**: Download the **Windows Ruby 1.8** version
 * [CouchDB](http://couchdb.apache.org/) - Download the 1.2.1 Windows version
