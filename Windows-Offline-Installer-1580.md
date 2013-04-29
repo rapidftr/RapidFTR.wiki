@@ -66,7 +66,7 @@ gem install bundler -v 1.2.5
 * Vendorize the gems for packing into the installer:
 ```
 del Gemfile.lock
-bundle install --path=vendor\bundle
+bundle install --path=vendor/bundle
 gem install rubygems-update -v 1.8.25 --install-dir=vendor/windows/ruby/1.8/
 gem install bundler -v 1.2.5 --install-dir=vendor/windows/ruby/1.8/
 ```
