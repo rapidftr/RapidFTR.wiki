@@ -37,12 +37,6 @@ rvm install 1.8.7 --with-gcc=clang
 * If you have RVM correctly configured, then just @cd <path-to-rapidftr-codebase>@, RVM will automatically create and use a gemset
 * Otherwise, run: @rvm --create use 1.8.7@rapidftr@
 
-h3. RubyGems and Bundler
-* @gem install bundler@
-* @bundle install@
-* And you're set
-* Always run rake with @bundle exec rake ...@ to ensure that proper version of rake is loaded
-
 h2. To run RapidFTR:
 
 * Follow [[Initial Seeding and Running]]
