@@ -50,8 +50,8 @@ gem install bundler -v 1.2.5
 ```
 del Gemfile.lock
 bundle install --path=vendor/bundle
-gem install rubygems-update -v 1.8.25 --install-dir=vendor/windows/ruby/1.8/
-gem install bundler -v 1.2.5 --install-dir=vendor/windows/ruby/1.8/
+gem install rubygems-update -v 1.8.25 --install-dir=vendor/bundle/ruby/1.8/
+gem install bundler -v 1.2.5 --install-dir=vendor/windows/bundle/1.8/
 ```
 * Compile the assets (NOTE: this may take quite some time)
 ```
