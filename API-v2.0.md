@@ -19,42 +19,42 @@ For the complete API documentation take a look at the [Apigee interactive consol
 
 This Wiki shall only list the usage of the APIs. Please refer to the Apigee interactive console for the actual request/response formats, since that is more interactive.
 
-### `POST /api/login`
+### POST `/api/login`
 
 Entry point for using the API. First call this and save the cookie returned.
 
-### `POST /api/logout`
+### POST `/api/logout`
 
 The current session will be invalidated. Remember to pass the cookie that you want to logout.
 
-### `GET /api/children`
+### GET `/api/children`
 
 Lists all Child records, without any pagination. The current user must be a verified user to use this API.
 
-### `POST /api/children`
+### POST `/api/children`
 
 Create a verified child record. The current user must be a verified user to use this API.
 
-### `GET /api/children/{child id}`
+### GET `/api/children/{child id}`
 
 Get a Child record. The current user must be a registered user to use this API.
 
-### `POST /api/children/{child id}`
+### POST `/api/children/{child id}`
 
 Update a Child record. The current user must be a registered user to use this API.
 
-### `POST /api/children/unverified`
+### POST `/api/children/unverified`
 
 Used by Unverified users to create an unverified child record.
 
-### `GET /api/children/ids`
+### GET `/api/children/ids`
 
 Returns IDs and latest version numbers for all child records in the system. Used for comparing which child records have been updated.
 
-### `GET /api/children/{child_id}/photo/{photo_id}`
+### GET `/api/children/{child_id}/photo/{photo_id}`
 
 Fetch Photo for a Child record
 
-### `GET /api/children/{child_id}/audio/{audio_id}`
+### GET `/api/children/{child_id}/audio/{audio_id}`
 
 Fetch Audio file for a Child record
