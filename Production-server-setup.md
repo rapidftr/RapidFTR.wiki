@@ -1,4 +1,4 @@
-## [New Production Server Deploy Notes](Production-Deployment-1577)
+[New Production Server Deploy Notes ](https://github.com/rapidftr/RapidFTR/wiki/Production-Deployment-%28Mingle-Story-1577%29)
 
 ## Old Production Server Deploy Notes
 
