@@ -5,56 +5,56 @@
 * Once logged in, an API session expires in one week
 * Session tokens are stored as encrypted cookies
 * Any API call which is not under "/api" is deprecated and needs to be ported
-* All API calls (except `/api/login`) MUST send the Cookie returned by `/api/login`
 
-### for the complete API documentation take a look at the [Apigee interactive console](https://apigee.com/rapidftr/console/rapidftr)
+## Getting Started
+
+* First call the Login API `/api/login`
+* Save the `Set-Cookie` returned by this API call, This cookie must be used for all subsequent requests
+* For all subsequent requests, set the `Cookie` header
+* Call `/api/logout` at the end to invalidate the cookie
+
+### Interactive API Documentation
+
+For the complete API documentation take a look at the [Apigee interactive console](https://apigee.com/rapidftr/console/rapidftr)
+
+This Wiki shall only list the usage of the APIs. Please refer to the Apigee interactive console for the actual request/response formats, since that is more interactive.
 
 ## `POST /api/login`
 
-### Purpose:
-
-Entry point for using the API
-
-### Input:
-
-* `user_name`
-* `password`
-* `imei`
-* `mobile_number` (optional)
-
-### Output:
-
-* `db_key` : Database unlock key for this IMEI
-* `organisation` : User's organisation
-* `language` : Default language of this server
-* `verified` : Whether this user is verified or not
-
-### HTTP Headers:
-
-* HTTP "201 CREATED" if successful
-* HTTP "401 UNAUTHORIZED" if wrong credentials
-* HTTP "403 FORBIDDEN" if device is blacklisted
-* `Cookie` : This contains an encrypted session token. This cookie must be returned for subsequent requests
-
-### Cucumber Tests:
-
-* `capybara_features/api/authentication.feature`
+Entry point for using the API. First call this and save the cookie returned.
 
 ## `POST /api/logout`
 
-### Purpose:
+The current session will be invalidated. Remember to pass the cookie that you want to logout.
 
-Destroy the active API session
+## `GET /api/children`
 
-### Input:
+Lists all Child records, without any pagination. The current user must be a verified user to use this API.
 
-* `Cookie` header
+## `POST /api/children`
 
-### Output:
+Create a verified child record. The current user must be a verified user to use this API.
 
-* Always outputs `true`
-* Once this API is called, any further API requests must fail since the session will no longer be active
+## `GET /api/children/{child id}`
 
-### Cucumber Tests:
+Get a Child record. The current user must be a registered user to use this API.
 
-* None yet
+## `POST /api/children/{child id}`
+
+Update a Child record. The current user must be a registered user to use this API.
+
+## `POST /api/children/unverified`
+
+Used by Unverified users to create an unverified child record.
+
+## `GET /api/children/ids`
+
+Returns IDs and latest version numbers for all child records in the system. Used for comparing which child records have been updated.
+
+## `GET /api/children/{child_id}/photo/{photo_id}`
+
+Fetch Photo for a Child record
+
+## `GET /api/children/{child_id}/audio/{audio_id}`
+
+Fetch Audio file for a Child record
