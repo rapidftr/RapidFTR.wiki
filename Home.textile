@@ -57,5 +57,5 @@ h3. Production Deployment
 * [[Setting up a new Blackberry]] 
 
 ***
-h3. Security with RapidFTR
-* [[Security with RapidFTR]]
+h3. Security
+* [[Security]]
