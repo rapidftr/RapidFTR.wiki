@@ -5,7 +5,9 @@ To get RapidFTR running on your Linux machine while it's in a dev environment, y
 * Java
 * Git
 * Ruby 1.8.7 via RVM
-* Install the following core software:
+
+### Install the following core software:
+
 ```
 sudo apt-get install libxml2-dev libxslt1-dev build-essential git openjdk-7-jdk imagemagick openssh-server
 ```
