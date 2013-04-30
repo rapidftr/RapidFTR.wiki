@@ -1,7 +1,7 @@
 ## Make sure
 
 * You have the RapidFTR codebase
-* You have installed Ruby, CouchDB and all other necessary software (follow the instructions for OSX, Windows or Linux)
+* You have installed Ruby, CouchDB and all other necessary software (follow the instructions for OSX, Windows or Linux in the wiki)
 * You have run `bundle install` to install all the gems
 
 ## If you have not yet created username/password for CouchDB:
