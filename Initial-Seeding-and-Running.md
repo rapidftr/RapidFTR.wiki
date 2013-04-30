@@ -1,9 +1,17 @@
+## Make sure
+
+* You have the RapidFTR codebase
+* You have installed Ruby, CouchDB and all other necessary software (follow the instructions for OSX, Windows or Linux)
+* You have run `bundle install` to install all the gems
+
 ## If you have not yet created username/password for CouchDB:
 
 * Either run:
 `bundle exec rake db:create_couch_sysadmin[<desired-username>, <desired-password>]`
 
-* Or go to: `localhost:5984/_utils` (assuming that's where your CouchDB is running)
+(OR)
+
+* Go to: `localhost:5984/_utils` (assuming that's where your CouchDB is running)
   * Click on "Signup" at the bottom right
   * And choose what username and password you want to use
 
@@ -20,17 +28,27 @@ That will create the CouchDB configuration file at `config/couchdb.yml`
 `bundle exec rake app:reset`
 This will add all the seed data (users and form sections)
 
-## First run:
+## Running tests
 
-* Run:
+* To run unit tests:
+`RAILS_ENV=test bundle exec rake spec`
+* To run cucumber headless tests:
+`RAILS_ENV=cucumber bundle exec rake cucumber:headless`
+* To run cucumber browser tests:
+`RAILS_ENV=cucumber bundle exec rake cucumber:browser`
+
+## Running the server:
+
+* Like any Rails project, run:
+`rails server`
+
+* To start Solr (required for searching), run:
+`bundle exec rake sunspot:clean_start`
+
+* To start the background scheduler, run:
+`bundle exec rake scheduler:restart`
+
+* To run all these in one go, run:
 `bundle exec rake app:run`
-This will compile the assets, start Solr and start a Scheduler job in the background
-
-* You can also run these individually:
-```
-bundle exec rake sunspot:clean_start
-bundle exec rake scheduler:restart
-rails server
-```
 
 Most of the time, you won't need the Scheduler (unless you're doing some work on the Scheduler). So its enough if you just start Solr, and henceforth just use `rails server` normally as in any rails project.
