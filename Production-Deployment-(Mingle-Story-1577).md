@@ -3,7 +3,7 @@
 * We support Ubuntu 12.04
 * Install the following core software:
 ```
-sudo apt-get install ruby1.8 rubygems1.8 libxml2-dev libxslt1-dev build-essential git openjdk-7-jdk imagemagick openssh-server
+sudo apt-get install python-software-properties ruby1.8 rubygems1.8 libxml2-dev libxslt1-dev build-essential git openjdk-7-jdk imagemagick openssh-server zlib1g-dev
 ```
 * Install latest CouchDB (1.2.x) from a PPA:
 ```
@@ -17,6 +17,53 @@ sudo apt-add-repository ppa:brightbox/passenger-nginx
 sudo apt-get update
 sudo apt-get install nginx-full
 ```
+* Install Bundler
+`sudo gem install bundler -v '1.2.5'`
+* Make sure nginx configuration is writable by admin:
+`sudo chown admin:admin /etc/nginx/sites-enabled`
+* Edit nginx configuration:
+`sudo vi /etc/nginx/nginx.conf`
+And make the following changes:
+  * Enable passenger for ruby by uncommenting the following lines under `http {` section:
+  ```
+  passenger_root /usr/lib/phusion-passenger;
+  passenger_ruby /usr/bin/ruby;
+  ```
+  * Add a server certificate under `http {` section:
+  ```
+  ssl_certificate <</full/path/to/server_cert.pem>>;
+  ssl_certificate_key <</full/path/to/server_key.pem>>;
+  ssl_session_timeout  5m;
+  ssl_protocols  SSLv2 SSLv3 TLSv1;
+  ssl_ciphers  ALL:!kEDH!ADH:!EXPORT56:RC4+RSA:+HIGH:+MEDIUM:+LOW:+SSLv2:+EXP;
+  ssl_prefer_server_ciphers   on;
+  ```
+  * Save the file and restart nginx:
+  ` sudo /etc/init.d/nginx restart`
+* Edit CouchDB file:
+`sudo vi /etc/couchdb/local.ini`
+And make the following changes:
+  * Make CouchDB listen on `0.0.0.0` for server-to-server replication.
+  ```
+  # Change:
+  ;bind_address = 127.0.0.1
+  # To:
+  bind_address = 0.0.0.0
+  ```
+  * Make CouchDB use SSL:
+  ```
+  [ssl]
+  cert_file = <</full/path/to/server_cert.pem>>
+  key_file = <</full/path/to/server_key.pem>>
+  ```
+  * Add an administrator account:
+  ```
+  [admins]
+  <<admin-username> = <<admin-password>>
+  # This password will get automatically salted and hashed by CouchDB
+  ```
+  * Save the file and restart couchdb:
+  `sudo /etc/init.d/couchdb restart`
 
 ## Deploying to the Web Server
 
@@ -33,8 +80,8 @@ cap
   -S https_port=443 
   -S solr_port=8983 
   -S couchdb_host=localhost
-  -S couchdb_username=<username for couchdb, or empty for the first time>
-  -S couchdb_password=<password for couchdb, or empty for the first time>
+  -S couchdb_username=<username for couchdb>
+  -S couchdb_password=<password for couchdb>
   -S nginx_site_conf=/etc/nginx/sites-enabled
   -S branch=<commit ID, or branch name like release1 or master>
 deploy
@@ -55,13 +102,3 @@ A clear and standard directory structure will be created in the target Web Serve
       * production.log - Logs from the RapidFTR rails application
       * rapidftr-scheduler.output - Scheduler log
     * bundle/ - all shared ruby gems used for by RapidFTR
-
-## Securing CouchDB
-
-* The first time the app is deployed using the above cap command, you need to create a CouchDB administrator
-* Login to the web server where RapidFTR was just deployed, and run:
-```
-cd /srv/rapid_ftr_production/current
-RAILS_ENV=production COUCH_USERNAME=<desired username> COUCH_PASSWORD=<desired password> bundle exec rake db:create_couch_sysadmin
-```
-* After you've setup a password for CouchDB, from the next time when you're doing cap deploy, make use of that username and password for couchdb_username and couchdb_password
