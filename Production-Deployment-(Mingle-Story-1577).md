@@ -2,7 +2,9 @@
 
 * We support Ubuntu 12.04
 * Make sure you add a separate `admin` user:
-`sudo adduser admin`
+```
+sudo adduser admin
+```
 * Install the following core software:
 ```
 sudo apt-get install python-software-properties ruby1.8 rubygems1.8 libxml2-dev libxslt1-dev build-essential git openjdk-7-jdk imagemagick openssh-server zlib1g-dev
@@ -20,7 +22,9 @@ sudo apt-get update
 sudo apt-get install nginx-full
 ```
 * Install Bundler
-`sudo gem install bundler -v '1.2.5'`
+```
+sudo gem install bundler -v "1.2.5"
+```
 * Make sure nginx configuration is writable by admin:
 ```
 sudo chown admin:admin /srv
@@ -44,9 +48,13 @@ And make the following changes:
   ssl_prefer_server_ciphers   on;
   ```
   * Save the file and restart nginx:
-  ` sudo /etc/init.d/nginx restart`
+  ```
+  sudo /etc/init.d/nginx restart
+  ```
 * Edit CouchDB file:
-`sudo vi /etc/couchdb/local.ini`
+```
+sudo vi /etc/couchdb/local.ini
+```
 And make the following changes:
   * Make CouchDB listen on `0.0.0.0` for server-to-server replication.
   ```
@@ -76,7 +84,9 @@ And make the following changes:
   # This password will get automatically salted and hashed by CouchDB
   ```
   * Save the file and restart couchdb:
-  `sudo /etc/init.d/couchdb restart`
+  ```
+  sudo /etc/init.d/couchdb restart
+  ```
   * Enable CouchDB over firewall:
   ```
   sudo ufw allow 5984
