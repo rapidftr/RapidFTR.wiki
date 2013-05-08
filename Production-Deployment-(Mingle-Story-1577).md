@@ -1,6 +1,8 @@
 ## Setting up the web server
 
 * We support Ubuntu 12.04
+* Make sure you add a separate `admin` user:
+`sudo adduser admin`
 * Install the following core software:
 ```
 sudo apt-get install python-software-properties ruby1.8 rubygems1.8 libxml2-dev libxslt1-dev build-essential git openjdk-7-jdk imagemagick openssh-server zlib1g-dev
@@ -20,7 +22,10 @@ sudo apt-get install nginx-full
 * Install Bundler
 `sudo gem install bundler -v '1.2.5'`
 * Make sure nginx configuration is writable by admin:
-`sudo chown admin:admin /etc/nginx/sites-enabled`
+```
+sudo chown admin:admin /srv
+sudo chown admin:admin /etc/nginx/sites-enabled
+```
 * Edit nginx configuration:
 `sudo vi /etc/nginx/nginx.conf`
 And make the following changes:
@@ -52,18 +57,31 @@ And make the following changes:
   ```
   * Make CouchDB use SSL:
   ```
+  [daemons]
+  # Make sure below line is present and NOT commented:
+  httpsd = {couch_httpd, start_link, [https]}
+
   [ssl]
   cert_file = <</full/path/to/server_cert.pem>>
   key_file = <</full/path/to/server_key.pem>>
   ```
   * Add an administrator account:
   ```
+  [couch_httpd_auth]
+  # Make sure the below line is present and NOT commented:
+  require_valid_user = true
+
   [admins]
   <<admin-username> = <<admin-password>>
   # This password will get automatically salted and hashed by CouchDB
   ```
   * Save the file and restart couchdb:
   `sudo /etc/init.d/couchdb restart`
+  * Enable CouchDB over firewall:
+  ```
+  sudo ufw allow 5984
+  sudo ufw allow 6984
+  ```
 
 ## Deploying to the Web Server
 
