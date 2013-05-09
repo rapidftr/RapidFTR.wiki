@@ -7,4 +7,4 @@
 * [Production server setup ](https://github.com/rapidftr/RapidFTR/wiki/Production-server-setup-(Archived)
 * [Setting up a new Blackberry](https://github.com/rapidftr/RapidFTR/wiki/Setting-up-a-new-Blackberry-(Archived)
 * [Setting up ssl ](https://github.com/rapidftr/RapidFTR/wiki/Setting-up-ssl-(Archived)
-* [Ubuntu installer for RapidFTR web app (offline installation) ](https://github.com/rapidftr/RapidFTR/wiki/Ubuntu-installer-for-RapidFTR-web-app-(offline-installation)-(Archived)
+* [Ubuntu installer for RapidFTR web app (offline installation) ](https://github.com/rapidftr/RapidFTR/wiki/Ubuntu-installer-for-RapidFTR-web-app-(offline-installation)
