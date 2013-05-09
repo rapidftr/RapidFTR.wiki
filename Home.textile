@@ -42,14 +42,14 @@ h4. RapidFTR Android Client Development
 * "Android Automated Testing":https://github.com/rapidftr/RapidFTR/wiki/Android-Edition 
 
 ***
-h3. UAT / Demo / Production Environment Set Up
-* "UAT / Demo / Production Deployment":https://github.com/rapidftr/RapidFTR/wiki/Production-Deployment
+h3. Demo / UAT / Production Environment Set Up
+* "Demo/ UAT / Production Deployment":https://github.com/rapidftr/RapidFTR/wiki/Production-Deployment
 * [[Troubleshooting Production]]
 * [[Production Failover Setup]]
 
-h3. Setting up RapidFTR on Netbooks
-* "Offline Installation in Ubuntu":wiki/Ubuntu-Offline-Installer-1580
-* "Offline Installation in Windows":wiki/Windows-Offline-Installer-1580
+h3. Setting-up RapidFTR on Netbooks
+* "Offline Installation Procedures for Ubuntu Netbook":wiki/Ubuntu-Offline-Installer-1580
+* "Offline Installation Procedures Windows Netbook":wiki/Windows-Offline-Installer-1580
 
 ***
 h3. Security
