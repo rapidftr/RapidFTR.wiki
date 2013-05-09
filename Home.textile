@@ -62,4 +62,4 @@ h3. Security
 
 ***
 h3. Archived Pages : Do Not Use
-* [[https://github.com/rapidftr/RapidFTR/wiki/Archived-Pages--:-Do-not-use]]
+* "Click here for Full List of Archived Pages":https://github.com/rapidftr/RapidFTR/wiki/Archived-Pages--:-Do-not-use
