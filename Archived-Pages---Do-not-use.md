@@ -2,9 +2,9 @@
 * [How to run JSpec Tests](https://github.com/rapidftr/RapidFTR/wiki/How-to-run-JSpec-tests-%28-Archived-%29)
 * [Install and run on Debian based Linux Distributions ](https://github.com/rapidftr/RapidFTR/wiki/Install-and-run-on-Debian-based-Linux-Distributions-(-Archived-))
 * [Install and run on RPM based Linux Distributions ](https://github.com/rapidftr/RapidFTR/wiki/Install-and-run-on-RPM-based-Linux-Distributions-(-Archived-))
-* Install and run RapidFTR on Linux inside a virtual machine
-* Key entities
-* Production server setup
-* Setting up a new Blackberry
-* Setting up ssl
-* Ubuntu installer for RapidFTR web app (offline installation)
+* [Install and run RapidFTR on Linux inside a virtual machine ](https://github.com/rapidftr/RapidFTR/wiki/Install-and-run-RapidFTR-on-Linux-inside-a-virtual-machine-(-Archived-))
+* [Key entities ](https://github.com/rapidftr/RapidFTR/wiki/Key-entities-(Archived))
+* [Production server setup ](https://github.com/rapidftr/RapidFTR/wiki/Production-server-setup-(Archived))
+* [Setting up a new Blackberry](https://github.com/rapidftr/RapidFTR/wiki/Setting-up-a-new-Blackberry-(Archived))
+* [Setting up ssl ](https://github.com/rapidftr/RapidFTR/wiki/Setting-up-ssl-(Archived))
+* [Ubuntu installer for RapidFTR web app (offline installation) ](https://github.com/rapidftr/RapidFTR/wiki/Ubuntu-installer-for-RapidFTR-web-app-(offline-installation)-(Archived))
