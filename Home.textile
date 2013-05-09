@@ -47,7 +47,7 @@ h3. Demo / UAT / Production Environment Set Up
 * [[Troubleshooting Production]]
 * [[Production Failover Setup]]
 
-h3. Setting-up RapidFTR on Netbooks
+h3. Installing RapidFTR on Netbooks
 * "Offline Installation Procedures for Ubuntu Netbook":wiki/Ubuntu-Offline-Installer-1580
 * "Offline Installation Procedures for Windows Netbook":wiki/Windows-Offline-Installer-1580
 
