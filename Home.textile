@@ -6,20 +6,11 @@ Prospective and active contributors should join the "RapidFTR Google Group":http
 
 ***
 
-* [[Releases]]
-* "All RapidFTR Wiki Pages":https://github.com/rapidftr/RapidFTR/wiki/_pages -- Click through to here. There's lots more to look at.
+h3. Releases
+* Click "here":https://github.com/rapidftr/RapidFTR/wiki/Releases to download latest Windows Installer and APK
 
 ***
-h3. Functional Overview
-* [[Server to Server Synchronization]]
 
-***
-h3. API
-
-* [[API v2.0]]
-* [[API Overview]]
-
-***
 h3. Strategy, Design, and stuff
 * [[Contributing to RapidFTR]]
 * [[Tools being used]]
@@ -52,8 +43,22 @@ h3. Installing RapidFTR on Netbooks
 * "Offline Installation Procedures for Windows Netbook":wiki/Windows-Offline-Installer-1580
 
 ***
+h3. Functional Overview
+* [[Server to Server Synchronization]]
+
+***
+h3. API
+
+* [[API v2.0]]
+* [[API Overview]]
+
+***
 h3. Security
 * [[Security]]
+
+***
+h3.  All RapidFTR Wiki Pages
+* Click through "here":https://github.com/rapidftr/RapidFTR/wiki/_pages. There's lots more to look at.
 
 ***
 h3. Archived Pages : Do Not Use
