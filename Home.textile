@@ -31,14 +31,14 @@ h3. Strategy, Design, and stuff
 ***
 h3. Setting up Your Workstation for Development
 
-h4. Procedures for RapidFTR Web App Development
+h4. RapidFTR Web App Development
 * [[Using a VM for development]] (any OS, fastest to get started)
 * [[Install and run RapidFTR on OSX]]
 * [[Install and run RapidFTR on Linux]]
 * [[Install and run RapidFTR on Windows]]
 * [[Initial Seeding and Running]]
 
-h4. Procedures for RapidFTR Android Client Development
+h4. RapidFTR Android Client Development
 * "Android Automated Testing":https://github.com/rapidftr/RapidFTR/wiki/Android-Edition 
 
 ***
