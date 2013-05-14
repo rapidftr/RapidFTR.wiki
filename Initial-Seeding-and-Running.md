@@ -7,7 +7,7 @@
 ## If you have not yet created username/password for CouchDB:
 
 * Either run:
-`bundle exec rake db:create_couch_sysadmin[<desired-username>, <desired-password>]`
+`bundle exec rake db:create_couch_sysadmin[<desired-username>,<desired-password>]`
 
 (OR)
 
@@ -18,7 +18,7 @@
 ## Once you have a username/password for CouchDB:
 
 * Run:
-`bundle exec rake db:create_couchdb_yml[<username>, <password>]`
+`bundle exec rake db:create_couchdb_yml[<username>,<password>]`
 
 That will create the CouchDB configuration file at `config/couchdb.yml`
 
