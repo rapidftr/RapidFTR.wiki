@@ -44,7 +44,7 @@ And make the following changes:
   passenger_root /usr/lib/phusion-passenger;
   passenger_ruby /usr/bin/ruby;
   ```
-  * Add a server certificate under `http {` section:
+  * Add a server certificate under `http {` section. If you want to generate a local certificate (only for temporary uses), follow the [Nginx SSL guide](http://wiki.nginx.org/HttpSslModule#Generate_Certificates)
   ```
   ssl_certificate <</full/path/to/server_cert.pem>>;
   ssl_certificate_key <</full/path/to/server_key.pem>>;
