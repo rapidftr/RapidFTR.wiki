@@ -7,11 +7,12 @@ sudo adduser admin
 ```
 * Install the following core software:
 ```
+sudo apt-get update
 sudo apt-get install python-software-properties ruby1.8 rubygems1.8 libxml2-dev libxslt1-dev build-essential git openjdk-7-jdk imagemagick openssh-server zlib1g-dev
 ```
-* Install latest CouchDB (1.2.x) from a PPA:
+* Install latest CouchDB (1.3.x) from a PPA:
 ```
-sudo apt-add-repository ppa:longsleep/couchdb
+sudo apt-add-repository ppa:nilya/couchdb-1.3
 sudo apt-get update
 sudo apt-get install couchdb
 ```
