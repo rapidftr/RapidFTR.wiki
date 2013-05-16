@@ -27,8 +27,14 @@ sudo apt-add-repository ppa:brightbox/passenger-nginx
 sudo apt-get update
 sudo apt-get install nginx-full
 ```
-* Install Bundler
+* Make sure all Ruby gems don't install unnecessary documentation:
 ```
+echo "gem: --no-ri --no-rdoc" | sudo tee -a /etc/gemrc
+```
+* Install latest RubyGems and Bundler
+```
+sudo gem install rubygems-update -v 1.8.25
+sudo update_rubygems
 sudo gem install bundler -v "1.2.5"
 ```
 * Make sure nginx configuration is writable by admin:
