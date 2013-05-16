@@ -95,8 +95,7 @@ And make the following changes:
 
 ## Deploying to the Web Server
 
-* From the CI machine, go to the latest successful build folder (this is usually under /mnt/ci/TeamCity/buildAgent/work/)
-* This can also be done from your local development machine, provided you have setup RapidFTR in it as per the wiki pages for Linux/Mac/Windows
+* Checkout the **LATEST** RapidFTR code (either in your local machine, or in the CI). We always need the **LATEST** codebase to perform the deployment, even if you're deploying older releases.
 * Run these commands to perform the deployment:
 ```
 cap 
@@ -111,7 +110,7 @@ cap
   -S couchdb_username=<username for couchdb>
   -S couchdb_password=<password for couchdb>
   -S nginx_site_conf=/etc/nginx/sites-enabled
-  -S branch=<commit ID, or branch name like release1 or master>
+  -S branch=<branch that you want to deploy, like release1 or master>
 deploy
 ```
 
