@@ -1,3 +1,8 @@
+## General Warning
+
+* Copy and run each command individually. Don't copy bulk of commands and paste them. Because if you do bulk copy/paste - even if the first command fails, the second will start running and cause problems
+* Read the output of each command and make sure its successful before running the next. If you're not sure whether a command passed or failed, a good way is to check whether the exit code (`echo $?`) is `0`
+
 ## Setting up the web server
 
 * We support Ubuntu 12.04
