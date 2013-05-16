@@ -14,12 +14,9 @@ sudo apt-get install libxml2-dev libxslt1-dev build-essential git openjdk-7-jdk 
 
 ## CouchDB
 
-* If you have Ubuntu 12.04 or below, first add a PPA:
+* Install latest CouchDB (1.3.x) from a PPA:
 ```
-sudo apt-add-repository ppa:longsleep/couchdb
-```
-* Install couchdb using apt:
-```
+sudo apt-add-repository ppa:nilya/couchdb-1.3
 sudo apt-get update
 sudo apt-get install couchdb
 ```
