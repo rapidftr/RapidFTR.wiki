@@ -30,6 +30,10 @@ This will add all the seed data (users and form sections)
 
 ## Running tests
 
+**WARNING:** Before running the below commands, ensure sunspot is started:
+
+    bundle exec rake sunspot:solr:start
+
 * To run unit tests:
 `RAILS_ENV=test bundle exec rake spec`
 * To run cucumber headless tests:
