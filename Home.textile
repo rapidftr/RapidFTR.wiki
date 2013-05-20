@@ -7,7 +7,7 @@ Prospective and active contributors should join the "RapidFTR Google Group":http
 ***
 
 h3. Releases
-* [[Releases]]: All latest and archived releases (Windows Installers, Android APKs, etc)
+* "All latest and archived releases":Releases (Windows Installers, Android APKs, etc)
 
 ***
 
