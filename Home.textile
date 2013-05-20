@@ -7,7 +7,7 @@ Prospective and active contributors should join the "RapidFTR Google Group":http
 ***
 
 h3. Releases
-* Click "here":https://github.com/rapidftr/RapidFTR/wiki/Releases to download latest Windows Installer and APK
+* Click "here":https://github.com/rapidftr/RapidFTR/wiki/Releases for all the releases (Windows Installers, Android APKs, etc)
 
 ***
 
