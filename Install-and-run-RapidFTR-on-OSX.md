@@ -18,8 +18,7 @@ To get RapidFTR running on your machine while it&#39;s in a dev environment, you
 
 ### Git
 * Git should be bundled with the command line tools
-* If not, "See GitHub&#39;s advice here":http://help.github.com/mac-git-installation/
-* Clone our GitHub Repository: `git clone git://github.com/rapidftr/RapidFTR.git`
+* If not, [See GitHub's advice](http://help.github.com/mac-git-installation/)
 
 ### Ruby 1.9.3 via RVM
 * Follow [RVM install instructions](http://rvm.io/rvm/install/) to install RVM
