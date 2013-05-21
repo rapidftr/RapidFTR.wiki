@@ -4,7 +4,7 @@ To get RapidFTR running on your Linux machine while it's in a dev environment, y
 * ImageMagick
 * Java
 * Git
-* Ruby 1.8.7 via RVM
+* Ruby 1.9.3 via RVM
 
 ### Install the following core software:
 
