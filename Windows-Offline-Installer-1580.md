@@ -40,18 +40,10 @@ cd \
 git clone https://github.com/rapidftr/RapidFTR.git
 cd RapidFTR
 ```
-* Update RubyGems version
-```
-gem install rubygems-update -v 1.8.25
-update_rubygems
-gem install bundler -v 1.2.5
-```
 * Vendorize the gems for packing into the installer:
 ```
 del Gemfile.lock
 bundle install --path=vendor/bundle
-gem install rubygems-update -v 1.8.25 --install-dir=vendor/bundle/ruby/1.8/
-gem install bundler -v 1.2.5 --install-dir=vendor/windows/bundle/1.8/
 ```
 * Compile the assets (NOTE: this may take quite some time)
 ```
@@ -104,8 +96,8 @@ Once the dependencies are downloaded and the installer package is created, they 
 
 **NOTE**: WiX 3.7 is required only for generating the installer. Its not required when installing in the NetBook.
 
-* [RailsInstaller](http://railsinstaller.org) - **IMPORTANT**: Download the **Windows Ruby 1.8** version
-* [CouchDB](http://couchdb.apache.org/) - Download the 1.2.1 Windows version
+* [RailsInstaller](http://railsinstaller.org) - **IMPORTANT**: Download the big green **Windows Ruby 1.9** version
+* [CouchDB](http://couchdb.apache.org/) - Download the latest Windows version
 * [ImageMagick](http://www.imagemagick.org/script/binary-releases.php) - Download the static, x86 release (e.g. ImageMagick-x.y.z-Q16-x86-static.exe)
 * [NodeJS](http://nodejs.org/download/) - Required for Javascript compilation
 * [DotNet Framework]( http://www.microsoft.com/en-in/download/details.aspx?id=17718) (4.0 for XP SP3, 4.5 for Vista and above)
