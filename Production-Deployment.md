@@ -13,7 +13,7 @@ sudo adduser admin
 * Install the following core software:
 ```
 sudo apt-get update
-sudo apt-get install python-software-properties ruby1.8 rubygems1.8 libxml2-dev libxslt1-dev build-essential git openjdk-7-jdk imagemagick openssh-server zlib1g-dev
+sudo apt-get install python-software-properties libxml2-dev libxslt1-dev build-essential git openjdk-7-jdk imagemagick openssh-server zlib1g-dev
 ```
 * Install latest CouchDB (1.3.x) from a PPA:
 ```
@@ -21,20 +21,18 @@ sudo apt-add-repository ppa:nilya/couchdb-1.3
 sudo apt-get update
 sudo apt-get install couchdb
 ```
-* Install Nginx from a PPA:
+* Install Ruby 1.9 and Nginx from a PPA:
 ```
-sudo apt-add-repository ppa:brightbox/passenger-nginx
+sudo apt-add-repository ppa:brightbox/ruby-ng
 sudo apt-get update
-sudo apt-get install nginx-full
+sudo apt-get install nginx-full ruby1.9.3 passenger-common1.9
 ```
 * Make sure all Ruby gems don't install unnecessary documentation:
 ```
 echo "gem: --no-ri --no-rdoc" | sudo tee -a /etc/gemrc
 ```
-* Install latest RubyGems and Bundler
+* Install Bundler
 ```
-sudo gem install rubygems-update -v 1.8.25
-sudo update_rubygems
 sudo gem install bundler -v "1.2.5"
 ```
 * Make sure nginx configuration is writable by admin:
