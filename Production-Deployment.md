@@ -122,9 +122,13 @@ cap
   -S couchdb_host=localhost
   -S couchdb_username=<username for couchdb>
   -S couchdb_password=<password for couchdb>
-  -S nginx_site_conf=/etc/nginx/sites-enabled
+  -S nginx_site_conf=<path to nginx "sites-enabled" folder, e.g. /etc/nginx/sites-enabled>
   -S branch=<branch that you want to deploy, like release1 or master>
 deploy
+```
+* After deploying, you may need to restart nginx once, specially if its a first time deployment:
+```
+sudo /etc/init.d/nginx restart
 ```
 
 ## Directory Structure after Deployment
