@@ -26,7 +26,9 @@ To get RapidFTR running on your machine while it&#39;s in a dev environment, you
 ** Homebrew: `brew install apple-gcc42`
 * Install Ruby 1.9.3 by running the following command. The last `--patch railsexpress` will speed up Ruby a lot, but it is optional. You can safely omit the railsexpress patch if its not working in your machine.
 ```
-CC=/usr/local/bin/gcc-4.2 rvm install 1.9.3-p392 --with-gcc=gcc-4.2 [--patch railsexpress]
+CC=/usr/local/bin/gcc-4.2 rvm install 1.9.3-p392 --with-gcc=gcc-4.2 --patch railsexpress
+(OR)
+CC=/usr/local/bin/gcc-4.2 rvm install 1.9.3-p392 --with-gcc=gcc-4.2
 ```
 * Clone the RapidFTR codebase:
 ```
