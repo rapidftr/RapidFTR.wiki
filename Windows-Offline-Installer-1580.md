@@ -40,10 +40,11 @@ cd \
 git clone https://github.com/rapidftr/RapidFTR.git
 cd RapidFTR
 ```
-* Vendorize the gems for packing into the installer:
+* Cache the gems for packing into the installer:
 ```
 del Gemfile.lock
-bundle install --path=vendor/bundle
+bundle install
+bundle package --all
 ```
 * Compile the assets (NOTE: this may take quite some time)
 ```
