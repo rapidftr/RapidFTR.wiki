@@ -30,6 +30,7 @@ h4. RapidFTR Web App Development
 * [[Initial Seeding and Running]]
 
 h4. RapidFTR Android Client Development
+* "Setting up your Development Environment":https://github.com/rapidftr/RapidFTR---Android/wiki/Project-setup
 * "Android Automated Testing":https://github.com/rapidftr/RapidFTR/wiki/Android-Edition 
 
 ***
