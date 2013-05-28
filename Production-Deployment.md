@@ -41,7 +41,7 @@ sudo chown admin:admin /srv
 sudo chown admin:admin /etc/nginx/sites-enabled
 ```
 * Edit nginx configuration:
-`sudo vi /etc/nginx/nginx.conf`
+`sudo vim /etc/nginx/nginx.conf`
 And make the following changes:
   * Enable passenger for ruby by uncommenting the following lines under `http {` section:
   ```
@@ -64,7 +64,7 @@ And make the following changes:
   ```
 * Edit CouchDB file:
 ```
-sudo vi /etc/couchdb/local.ini
+sudo vim /etc/couchdb/local.ini
 ```
 And make the following changes:
   * Make CouchDB listen on `0.0.0.0` for server-to-server replication.
