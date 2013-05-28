@@ -2,7 +2,7 @@ RapidFTR is a mobile app and database system that lets aid workers collect and s
 
 Go To "bit.ly/ftrbundle":http://bit.ly/ftrbundle for a full list of developer resources.
 
-Prospective and active contributors should join the "RapidFTR Google Group":http://groups.google.com/group/rapidftr 
+Prospective and active contributors should join the "RapidFTR Google Group":http://groups.google.com/group/rapidftr
 
 ***
 
@@ -31,7 +31,7 @@ h4. RapidFTR Web App Development
 
 h4. RapidFTR Android Client Development
 * "Setting up your Development Environment":https://github.com/rapidftr/RapidFTR---Android/wiki/Project-setup
-* "Android Automated Testing":https://github.com/rapidftr/RapidFTR/wiki/Android-Edition 
+* "Android Automated Testing":https://github.com/rapidftr/RapidFTR/wiki/Android-Edition
 
 ***
 h3. Demo / UAT / Production Environment Set Up
@@ -40,8 +40,8 @@ h3. Demo / UAT / Production Environment Set Up
 * [[Production Failover Setup]]
 
 h3. Installing RapidFTR on Netbooks
-* "Offline Installation Procedures for Ubuntu Netbook":wiki/Ubuntu-Offline-Installer-1580
-* "Offline Installation Procedures for Windows Netbook":wiki/Windows-Offline-Installer-1580
+* [[Offline Installation on Ubuntu]]
+* [[Offline Installation on Windows]]
 
 ***
 h3. Functional Overview

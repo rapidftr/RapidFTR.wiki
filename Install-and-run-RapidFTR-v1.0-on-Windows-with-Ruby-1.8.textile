@@ -1,6 +1,6 @@
 *TESTED ON WINDOWS XP SP3*
 
-* Install the following software. Refer to the footnotes in [[Windows Offline Installer 1580]] for the latest download links.
+* Install the following software. Refer to the footnotes in [[Offline Installation On Windows]] for the latest download links.
   * RailsInstaller
   * CouchDB
   * ImageMagick
