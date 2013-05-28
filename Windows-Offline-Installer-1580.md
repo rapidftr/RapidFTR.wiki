@@ -61,8 +61,9 @@ lib\tasks\windows\7za.exe a -tzip lib\tasks\windows\Codebase.zip .\ -xr!.git -xr
 * Generate the package using WiX:
 ```
 cd lib\tasks\windows
+del *.msi
 set PATH=%PATH%;"C:\Program Files\WiX Toolset v3.7\bin"
-candle -ext WixUtilExtension RapidFTR.wxs
+candle -ext WixUtilExtension -ext WixUIExtension RapidFTR.wxs
 light  -ext WixUtilExtension -ext WixUIExtension RapidFTR.wixobj
 ```
 The last step may throw some warnings, ignore them as long as everything says "warning".
