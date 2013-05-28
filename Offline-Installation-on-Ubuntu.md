@@ -1,6 +1,6 @@
 In some situations, we may need to install RapidFTR in places where there is no internet connectivity. Hence we need an offline installer package which can then be installed offline via a CD or USB drive.
 
-## NOTE: The instructions are more important than the attached code
+#### NOTE: The instructions are more important than the attached code
 
 ## General Workflow:
 
