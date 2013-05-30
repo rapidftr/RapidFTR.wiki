@@ -1,4 +1,4 @@
-We use [Mingle](https://minglehosting.thoughtworks.com/rapidftr/projects/rapidftr) as a repository to track all work-items related to the RapidFTR application. This includes
+We use "Mingle":http://minglehosting.thoughtworks.com/rapidftr/projects/rapidftr as a repository to track all work-items related to the RapidFTR application. This includes
 * Feature components (story cards)
 * Defects 
 * Documentation 
