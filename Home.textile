@@ -6,7 +6,7 @@ h3. Learn More about RapidFTR
 
 h3. How to get started
 
-* Read about "ways in which you can contribute":https://github.com/rapidftr/RapidFTR/wiki/How-can-you-help-RapdiFTR-%3F
+* Read about "How you can help RapidFTR":https://github.com/rapidftr/RapidFTR/wiki/How-can-you-help-RapdiFTR-%3F
 
 * Look up Work Items in Mingle
 RapidFTR uses Mingle to track all features, defects, automation and pretty much any work-item including documentation and analysis. Click "here":https://github.com/rapidftr/RapidFTR/wiki/Mingle-for-RapidFTR to learn how to use Mingle for RapidFTR (includes how to create a mingle account)
@@ -20,7 +20,9 @@ RapidFTR uses Mingle to track all features, defects, automation and pretty much 
 * [[Contributing to RapidFTR]]
 
 * [[Tools being used]]
+
 ***
+
 
 h3. Releases
 * "All latest and archived releases"://wiki.github.com/rapidftr/RapidFTR/Releases (Windows Installers, Android APKs, etc)
