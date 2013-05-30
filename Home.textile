@@ -29,6 +29,11 @@ Click "here":https://github.com/rapidftr/RapidFTR/wiki/Mingle-for-RapidFTR to le
 
 h3. Releases
 * "All latest and archived releases"://wiki.github.com/rapidftr/RapidFTR/Releases (Windows Installers, Android APKs, etc)
+***
+
+h3. Functional & Technical Overview of Feature Modules
+* [[Server to Server Synchronization]]
+* "Roles and Permissions":https://github.com/rapidftr/RapidFTR/wiki/Roles-&-Permissions
 
 ***
 
@@ -62,11 +67,6 @@ h3. Demo / UAT / Production Environment Set Up
 h3. Installing RapidFTR on Netbooks
 * [[Offline Installation on Ubuntu]]
 * [[Offline Installation on Windows]]
-
-***
-h3. Functional & Technical Overview of Feature Modules
-* [[Server to Server Synchronization]]
-* "Roles and Permissions":https://github.com/rapidftr/RapidFTR/wiki/Roles-&-Permissions
 
 ***
 h3. API
