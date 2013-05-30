@@ -18,6 +18,8 @@ RapidFTR uses Mingle to track all features, defects, automation and pretty much 
 
 * [[Tools being used]]
 
+* "Set up your workstation for development":https://github.com/rapidftr/RapidFTR/wiki#setting-up-your-workstation-for-development (Technical Contributions)
+
 * Go To "bit.ly/ftrbundle":http://bit.ly/ftrbundle for a full list of developer resources.
 
 * [[Contributing to RapidFTR]] - For all technical contributions
