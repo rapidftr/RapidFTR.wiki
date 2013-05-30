@@ -1,4 +1,7 @@
-h1. Web App Development
+h2. Web App Development
+
+***
+
 
 [[Ruby on Rails]]
 
@@ -6,4 +9,6 @@ h1. Web App Development
 
 [[Mingle]]
 
-h1. Android App Development
+h2. Android App Development
+
+***
