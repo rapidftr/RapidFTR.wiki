@@ -4,6 +4,8 @@ RapidFTR as an application has both a mobile and a web interface. A mobile phone
 
 The web application will be used to enter additional information through further conversations with the children and share information across multiple centers.
 
+The web application is on <b> Ruby on Rails stack </b> and the current mobile application is on <b>Android </b> platform.
+
 h3. Learn More about RapidFTR
 * Visit the project website: "http://rapidftr.com":http://rapidftr.com 
 * Follow "@rapidftr":http://twitter.com/rapidftr on Twitter
