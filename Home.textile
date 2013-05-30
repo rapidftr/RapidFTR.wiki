@@ -38,6 +38,7 @@ h3. Releases
 
 h3. Functional & Technical Overview of Feature Modules
 * [[Architectural overview]]
+* Typical "User Scenarios":https://github.com/rapidftr/RapidFTR---Android/wiki/User-Scenarios for RapidFTR in the field 
 * "Roles and Permissions":https://github.com/rapidftr/RapidFTR/wiki/Roles-&-Permissions
 * [[Security]]
 * [[Server to Server Synchronization]]
