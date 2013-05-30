@@ -20,6 +20,10 @@ h3. Tester / Quality Analyst
 # Sign-up for the story that you want to automate by moving the card to the 'In Progress' lane
 # Remember to use "these":https://groups.google.com/d/msg/rapidftr/SpzoIYclL-Y/SNxKVNxhuKMJ pointers on automation
 
+***
+
 h3. Business Analyst (BA)
+
+***
 
 h3. Documentation
