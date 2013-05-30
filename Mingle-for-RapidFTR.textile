@@ -18,10 +18,8 @@ When you are logged-in, drag and drop the card that you are interested in to the
 ALTERNATIVELY: Open the card, In the lower section, set 'Status' field to "In Dev" from drop-down and enter your name in the 'Assigned To' field.
 
 6.<b> Notify the RapidFTR Group of your sign-up using this format: </b>
-
-[Signup #StoryCardNumber] Story-Card-Title
-Example: 
-[Signup #1821] Add System Log & CPIMS Audit Trail 
+    [Signup #StoryCardNumber] Story-Card-Title
+Eg: [Signup #1821] Add System Log & CPIMS Audit Trail 
 where 1821 is the StoryCardNumber & "Add System Log & CPIMS Audit Trail" is the Story-Card-Title
 
 7. <b>Very Important !! When your development effort is Complete <b>, raise a <b>Pull Request</b> and move the card to the <b>'Ready for Merge' Lane </b>
