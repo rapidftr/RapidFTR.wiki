@@ -16,7 +16,7 @@
 
 * IntelliJ IDEA 11 or later (OR) Eclipse ADT plugin for android is also fine.
  
-* [CI Environment](https://github.com/rapidftr/RapidFTR---Android/wiki/CI-Environment)
+### [CI Environment](https://github.com/rapidftr/RapidFTR---Android/wiki/CI-Environment)
 
 ### Requirements Repository
 
