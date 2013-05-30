@@ -23,13 +23,13 @@ h3. How to get started
 
 * Discuss & Collaborate - Join us in "IRC":https://github.com/rapidftr/RapidFTR/wiki/RapidFTR-IRC
 
-* [[Tools being used]]
+* Look up [[Tools being used]]
 
 * "Set up your workstation for development":https://github.com/rapidftr/RapidFTR/wiki#setting-up-your-workstation-for-development (For Technical Contributions)
 
 * Check out source code in "Github Repository for RapidFTR":https://github.com/rapidftr/RapidFTR <b>[OR] </b> Go To "bit.ly/ftrbundle":http://bit.ly/ftrbundle for a full list of developer resources.
 
-* Guidelines for [[Contributing to RapidFTR]] -  (For Technical Contributions)
+* Use Guidelines for [[Contributing to RapidFTR]] -  (For Technical Contributions)
 
 ***
 
