@@ -57,8 +57,9 @@ h3. Installing RapidFTR on Netbooks
 * [[Offline Installation on Windows]]
 
 ***
-h3. Functional Overview
+h3. Functional & Technical Overview of Feature Modules
 * [[Server to Server Synchronization]]
+* "Roles and Permissions":https://github.com/rapidftr/RapidFTR/wiki/Roles-&-Permissions
 
 ***
 h3. API
