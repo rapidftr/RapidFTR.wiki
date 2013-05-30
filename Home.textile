@@ -1,14 +1,14 @@
 RapidFTR is a mobile app and database system that lets aid workers collect and share information about children in emergency situations, so they can be reunited with their families. That process, called Family Tracing and Reunification (FTR), is currently done on paper.  The project initially came out of an "ITP":http://itp.nyu.edu class called Design for UNICEF, taught by Clay Shirky.  It is now in active development with help from volunteers from "ThoughtWorks":http://thoughtworks.com and the open source community. 
 
-Learn more through these resources
+h3. Learn More about RapidFTR
 * Visit the project website: "http://rapidftr.com":http://rapidftr.com 
 * Follow "@rapidftr":http://twitter.com/rapidftr on Twitter.
 
-How to get started
+h3. How to get started
 
 * Prospective and active contributors should join the mailing list at "RapidFTR Google Group":http://groups.google.com/group/rapidftr
 
-* join us in "IRC":https://github.com/rapidftr/RapidFTR/wiki/RapidFTR-IRC
+* Join us in "IRC":https://github.com/rapidftr/RapidFTR/wiki/RapidFTR-IRC
 
 * Go To "bit.ly/ftrbundle":http://bit.ly/ftrbundle for a full list of developer resources.
 
