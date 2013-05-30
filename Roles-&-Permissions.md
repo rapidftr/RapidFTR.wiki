@@ -32,7 +32,9 @@ The user with this permission can add Admin contact information/View System logs
 
 ## Roles Created as part of Data Feed
 
+## Roles Framework implementation
 
+Click [here](https://github.com/rapidftr/RapidFTR/wiki/Security#authorization-and-roles-framework) for Roles framework in RapidFTR covered under 'Security'
  
 
 
