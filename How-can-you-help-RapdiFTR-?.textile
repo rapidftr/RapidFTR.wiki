@@ -2,10 +2,9 @@ Listed below are the technical and non-technical roles through which you can con
 
 h3. Developer
 
-<u> Develop Feature Components / Fix Defects / Tech Debt (Technical Tasks) </u>
-
-# Look up the 'Ready for Dev' lane in the ""Development Wall":https://minglehosting.thoughtworks.com/rapidftr/projects/rapidftr/cards/grid?color_by=platform&filters[]=[Type][is][Story]&filters[]=[Type][is][Defect]&group_by[lane]=status&lanes=New%2CIn+Analysis%2CReady+for+Dev%2CIn+Dev%2CReady+for+Merge%2CIn+QA%2CReady+for+Acceptance%2CAccepted%2CParked&tab=Public&tagged_with=public" in Mingle 
-# Sign for the story / defect by moving the card to the 'In Dev' lane
+# Help develop Feature Components
+# Fix Defects
+# Address Tech Debt and other Technical Tasks
 
 ***
 
@@ -13,7 +12,7 @@ h3. Tester / Quality Analyst
 
 <u> Manual Testing </u>
 # Look up the "Mingle Development":https://minglehosting.thoughtworks.com/rapidftr/projects/rapidftr/cards/grid?tagged_with=public&filters[]=[Type][is][Story]&filters[]=[Type][is][Defect]&style=grid&group_by[lane]=status&color_by=platform&lanes=New%2CIn%20Analysis%2CReady%20for%20Dev%2CIn%20Dev%2CReady%20for%20Merge%2CIn%20QA%2CReady%20for%20Acceptance%2CAccepted%2CParked&tab=Public|public development] wall for stories in Ready for QA lane and can sign them up
-# Do a random sanity test and log defect cards, tagging these as 'public'. If you need help with 'tagging' please refer Mingle help.
+# Do a random sanity test and create defect cards, tagging these as 'public'. If you need help with 'tagging' or creating a Mingle defect card please refer Mingle help or write to rapidftr@googlegroups.com
 
 <u> Automated Testing </u>
 # Look up the list of stories in the 'Ready Lane' in the ""Automation Wall":https://minglehosting.thoughtworks.com/rapidftr/projects/rapidftr/cards/grid?color_by=type&filters[]=[Type][is][Story]&filters[]=[Type][is][Defect]&filters[]=[RFTR_Release][is][%28Previous+Release%29]&filters[]=[RFTR_Release][is][%28Current+Release%29]&group_by[lane]=automation+status&lanes=+%2CReady%2CIn+progress%2CCompleted&style=grid&tab=Automation+Wall" in Mingle
