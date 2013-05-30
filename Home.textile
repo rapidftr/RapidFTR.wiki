@@ -14,13 +14,13 @@ RapidFTR uses Mingle to track all features, defects, automation and pretty much 
 
 * Prospective and active contributors should join the mailing list at "RapidFTR Google Group":http://groups.google.com/group/rapidftr
 
-* Join us in "IRC":https://github.com/rapidftr/RapidFTR/wiki/RapidFTR-IRC
-
-* Go To "bit.ly/ftrbundle":http://bit.ly/ftrbundle for a full list of developer resources.
+* Discuss with other members - Join us in "IRC":https://github.com/rapidftr/RapidFTR/wiki/RapidFTR-IRC
 
 * [[Tools being used]]
 
-* [[Contributing to RapidFTR]] - For all technical roles
+* Go To "bit.ly/ftrbundle":http://bit.ly/ftrbundle for a full list of developer resources.
+
+* [[Contributing to RapidFTR]] - For all technical contributions
 
 ***
 
