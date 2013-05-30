@@ -2,7 +2,8 @@ RapidFTR is a mobile app and database system that lets aid workers collect and s
 
 h3. Learn More about RapidFTR
 * Visit the project website: "http://rapidftr.com":http://rapidftr.com 
-* Follow "@rapidftr":http://twitter.com/rapidftr on Twitter.
+* Follow "@rapidftr":http://twitter.com/rapidftr on Twitter
+* RapidFTR Blogs "here":http://www.humanitarianinnovation.org/blog/1431 and "here":http://rapidftr.com/blog
 
 h3. How to get started
 
@@ -19,7 +20,7 @@ RapidFTR uses Mingle to track all features, defects, automation and pretty much 
 
 * [[Tools being used]]
 
-* [[Contributing to RapidFTR - All technical roles]]
+* [[Contributing to RapidFTR]] - For all technical roles
 
 ***
 
