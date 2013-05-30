@@ -2,7 +2,9 @@ RapidFTR is a mobile app and database system that lets aid workers collect and s
 
 Go To "bit.ly/ftrbundle":http://bit.ly/ftrbundle for a full list of developer resources.
 
-Prospective and active contributors should join the "RapidFTR Google Group":http://groups.google.com/group/rapidftr
+Prospective and active contributors should join the mailing list at "RapidFTR Google Group":http://groups.google.com/group/rapidftr
+
+Or join us in IRC
 
 ***
 
