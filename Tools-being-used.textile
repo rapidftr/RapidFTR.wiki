@@ -1,7 +1,5 @@
 h2. Web App Development
 
-***
-
 
 [[Ruby on Rails]]
 
@@ -11,4 +9,4 @@ h2. Web App Development
 
 h2. Android App Development
 
-***
+
