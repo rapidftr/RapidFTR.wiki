@@ -17,9 +17,9 @@ h3. How to get started
 * Look up Work Items in Mingle - RapidFTR's Requirements repository 
 "Learn how to use":https://github.com/rapidftr/RapidFTR/wiki/Mingle-for-RapidFTR [[Mingle for RapidFTR]] (includes How to create a mingle account + sign-up for a work-item/story)
 
-* Prospective and active contributors should join the mailing list at "RapidFTR Google Group":http://groups.google.com/group/rapidftr
+* <b> Join Mailing List - </b>Prospective and active contributors should join the "RapidFTR Google Group":http://groups.google.com/group/rapidftr
 
-* Discuss with other members - Join us in "IRC":https://github.com/rapidftr/RapidFTR/wiki/RapidFTR-IRC
+* Discuss & Collaborate - Join us in "IRC":https://github.com/rapidftr/RapidFTR/wiki/RapidFTR-IRC
 
 * [[Tools being used]]
 
