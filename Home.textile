@@ -6,6 +6,8 @@ h3. Learn More about RapidFTR
 
 h3. How to get started
 
+* Read about "ways in which you can contribute":https://github.com/rapidftr/RapidFTR/wiki/How-can-you-help-RapdiFTR-%3F
+
 * Prospective and active contributors should join the mailing list at "RapidFTR Google Group":http://groups.google.com/group/rapidftr
 
 * Join us in "IRC":https://github.com/rapidftr/RapidFTR/wiki/RapidFTR-IRC
