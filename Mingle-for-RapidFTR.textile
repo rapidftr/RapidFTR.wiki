@@ -1,4 +1,4 @@
-"Mingle":http://minglehosting.thoughtworks.com/rapidftr/projects/rapidftr is the requirements / project management repository used to track all work-items related to the RapidFTR application. This includes
+"Mingle":http://minglehosting.thoughtworks.com/rapidftr/projects/rapidftr is the requirements / project management repository used to track all work-items related to the RapidFTR application. Work items include
 * Feature components (story cards)
 * Defects 
 * Documentation 
