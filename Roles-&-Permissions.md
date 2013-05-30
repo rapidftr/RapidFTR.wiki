@@ -1,4 +1,4 @@
-A Rapidftr user can be given limited/unlimited access to the system based upon the permission given to the roles which he/she is assigned to. 
+A Rapidftr user can be given limited/unlimited access to the system functionality based upon the permission given to the roles which he/she is assigned to. 
 
 ## How can you create a Role:
 
@@ -7,7 +7,30 @@ A Rapidftr user can be given limited/unlimited access to the system based upon t
 3. Choose a name for the Role and permission for that role 
 4. Save the Changes
 
-Permissions:
+## Permissions
+### Children
+The user who has these permission set to his role can do register a child record ,edit a record, export them to pdf/csv/CPIMS/Photowall.
+**_Note:_** A person who is given Edit child permission should also be assigned View & Search Permission
+
+### Forms
+The user with this permission can create/delete/hide/show/reorder forms & fields that needs to be part of the registration page. This user owns up the responsibility of providing the translations to the respective forms/fields in the respective languages.
+
+### Users
+The user with this permission can create/edit/disable/delete users who is assigned to some specific roles. This user is also responsible to approve/block the unverified users.
+
+### Devices
+The user with this permission can Blacklist Mobile Devices & Manage the Server to Server sync replications ( configure a server to Sync the data from the other server)
+
+### Reports
+The user with this permission can view & download the reports that is been generated every Monday. These reports contains the list of child records based on FTR status/Gender/Protection Status
+
+### Roles
+The user with this permission can create/edit/view roles that needs to be part of the Rapidftr application
+
+### System
+The user with this permission can add Admin contact information/View System logs/Highlight fields/Manage server Synchronization Users.
+
+## Roles Created as part of Data Feed
 
 
  
