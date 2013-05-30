@@ -1,4 +1,4 @@
-There are a number of ways, technical and non-technical, that you can contribute. Listed below are roles and activities through which that you can contribute at this time
+Listed below are the technical and non-technical roles through which you can contribute.
 
 h3. Developer
 
