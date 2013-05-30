@@ -8,7 +8,9 @@ h3. Learn More about RapidFTR
 * Visit the project website: "http://rapidftr.com":http://rapidftr.com 
 * Follow "@rapidftr":http://twitter.com/rapidftr on Twitter
 * Subscribe to "RapidFTR on Youtube (Channel name: Admin RapidFTR)":http://www.youtube.com/channel/UCg7YJsutKeFElI-8yBgXzLw 
-* RapidFTR Blogs "here":http://www.humanitarianinnovation.org/blog/1431 and "here":http://rapidftr.com/blog
+* Read RapidFTR Blogs 
+- "Humanitarian Innovation Blog":http://www.humanitarianinnovation.org/blog/1431 
+- "RapidFTR Blog":http://rapidftr.com/blog
 
 h3. How to get started
 
