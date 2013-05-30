@@ -10,7 +10,7 @@ h3. How to get started
 * Read about "How you can help RapidFTR":https://github.com/rapidftr/RapidFTR/wiki/How-can-you-help-RapdiFTR-%3F
 
 * Look up Work Items in Mingle - RapidFTR's Requirements repository 
-Click "here":https://github.com/rapidftr/RapidFTR/wiki/Mingle-for-RapidFTR to learn how to use Mingle for RapidFTR (includes how to create a mingle account) and sign-up for a work-item/story
+Click "here":https://github.com/rapidftr/RapidFTR/wiki/Mingle-for-RapidFTR to learn how to use [[Mingle for RapidFTR]] (includes How to create a mingle account + sign-up for a work-item/story)
 
 * Prospective and active contributors should join the mailing list at "RapidFTR Google Group":http://groups.google.com/group/rapidftr
 
