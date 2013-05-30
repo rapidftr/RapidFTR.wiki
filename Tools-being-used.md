@@ -16,6 +16,6 @@
 
 * IntelliJ IDEA 11 or later (OR) Eclipse ADT plugin for android is also fine.
  
-### Project Management
+### Requirements Repository
 
-* Mingle - v13.2.1
+* [Mingle](https://github.com/rapidftr/RapidFTR/wiki/Mingle-for-RapidFTR) - v13.2.1
