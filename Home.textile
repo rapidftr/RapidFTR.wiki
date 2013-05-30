@@ -17,9 +17,9 @@ RapidFTR uses Mingle to track all features, defects, automation and pretty much 
 
 * Go To "bit.ly/ftrbundle":http://bit.ly/ftrbundle for a full list of developer resources.
 
-* [[Contributing to RapidFTR]]
-
 * [[Tools being used]]
+
+* [[Contributing to RapidFTR - All technical roles]]
 
 ***
 
