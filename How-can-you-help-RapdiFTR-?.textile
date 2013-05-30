@@ -11,7 +11,7 @@ h3. Developer
 h3. Tester / Quality Analyst
 
 <u> Manual Testing </u>
-# Look up the "Mingle Development":https://minglehosting.thoughtworks.com/rapidftr/projects/rapidftr/cards/grid?tagged_with=public&filters[]=[Type][is][Story]&filters[]=[Type][is][Defect]&style=grid&group_by[lane]=status&color_by=platform&lanes=New%2CIn%20Analysis%2CReady%20for%20Dev%2CIn%20Dev%2CReady%20for%20Merge%2CIn%20QA%2CReady%20for%20Acceptance%2CAccepted%2CParked&tab=Public|public development] wall for stories in Ready for QA lane and can sign them up
+# Look up the "Mingle Development Wall":https://minglehosting.thoughtworks.com/rapidftr/projects/rapidftr/cards/grid?color_by=platform&filters[]=[Type][is][Story]&filters[]=[Type][is][Defect]&filters[]=[RFTR_Release][is][1185]&filters[]=[RFTR_Release][is][1645]&group_by[lane]=status&lanes=New%2CIn+Analysis%2CReady+for+Dev%2CIn+Dev%2CReady+for+Merge%2CIn+QA%2CReady+for+Acceptance%2CAccepted%2CParked&tab=Public&tagged_with=public for stories in Ready for QA lane and can sign them up
 # Do a random sanity test and create defect cards, tagging these as 'public'. If you need help with 'tagging' or creating a Mingle defect card please refer Mingle help or write to rapidftr@googlegroups.com
 
 <u> Automated Testing </u>
