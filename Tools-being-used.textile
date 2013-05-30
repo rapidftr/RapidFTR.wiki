@@ -1,12 +1,14 @@
 h3. Web App Development
 
-Ruby 1.9.3 via RVM
+* Ruby 1.9.3 via RVM
 
-Rails - v2.3
+* Rails - v2.3
 
-CouchDB - v1.3
-
-Mingle - v13.2.1
+* CouchDB - v1.3
 
 h3. Android App Development
+
+h3. Project Management
+
+* Mingle - v13.2.1
 
