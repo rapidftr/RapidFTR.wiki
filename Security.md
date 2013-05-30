@@ -2,7 +2,7 @@ Here are some security bits which we've covered in the current web/android app. 
 
 Hearing more about the security requirements from lead/partner agencies would help a lot to understand what we can/cannot implement. 
 
-Information on Android security is documented [here](https://github.com/rapidftr/RapidFTR---Android/wiki/Security-Approach)
+<b> Information on Android security is documented [here](https://github.com/rapidftr/RapidFTR---Android/wiki/Security-Approach) </b>
 
 ## Session/API Security:
 
