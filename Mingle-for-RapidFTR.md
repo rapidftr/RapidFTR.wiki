@@ -4,7 +4,7 @@ We use [Mingle](https://minglehosting.thoughtworks.com/rapidftr/projects/rapidft
 * Documentation 
 * Components needing Analysis and Design
 
-Use the following step-by-step process to learn how to use Mingle
+Use the following steps to learn how to use Mingle
 
 1. Begin by [creating a RapidFTR Mingle account](https://github.com/rapidftr/RapidFTR/wiki/Mingle-Sign-Up)
 2. Sign-in using your account 
