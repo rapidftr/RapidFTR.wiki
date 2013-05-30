@@ -29,18 +29,20 @@ Click "here":https://github.com/rapidftr/RapidFTR/wiki/Mingle-for-RapidFTR to le
 
 h3. Releases
 * "All latest and archived releases"://wiki.github.com/rapidftr/RapidFTR/Releases (Windows Installers, Android APKs, etc)
+
 ***
 
 h3. Functional & Technical Overview of Feature Modules
-* [[Server to Server Synchronization]]
+* [[Architectural overview]]
 * "Roles and Permissions":https://github.com/rapidftr/RapidFTR/wiki/Roles-&-Permissions
+* [[Security]]
+* [[Server to Server Synchronization]]
 
 ***
 
 h3. Strategy, Design, and stuff
 
 * [[Testing Strategy]]
-* [[Architectural overview]]
 * "API Overview":http://wiki.github.com/rapidftr/RapidFTR/api-overview
 * "Build Server":http://ec2-54-224-119-2.compute-1.amazonaws.com:8111/login.html
 
@@ -73,10 +75,6 @@ h3. API
 
 * [[API v2.0]]
 * [[API Overview]]
-
-***
-h3. Security
-* [[Security]]
 
 ***
 h3.  All RapidFTR Wiki Pages
