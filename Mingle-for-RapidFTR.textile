@@ -6,13 +6,23 @@ We use [Mingle](https://minglehosting.thoughtworks.com/rapidftr/projects/rapidft
 
 Use the following steps to learn how to use Mingle
 
-1. Begin by [creating a RapidFTR Mingle account](https://github.com/rapidftr/RapidFTR/wiki/Mingle-Sign-Up)
-2. Sign-in using your account 
-3. View the [development wall](https://minglehosting.thoughtworks.com/rapidftr/projects/rapidftr/cards/grid?color_by=platform&filters[]=[Type][is][Story]&filters[]=[Type][is][Defect]&filters[]=[RFTR_Release][is][1185]&filters[]=[RFTR_Release][is][1645]&group_by[lane]=status&lanes=New%2CIn+Analysis%2CReady+for+Dev%2CIn+Dev%2CReady+for+Merge%2CIn+QA%2CReady+for+Acceptance%2CAccepted%2CParked&style=grid&tab=Public&tagged_with=public) (Note: The [automation wall](https://minglehosting.thoughtworks.com/rapidftr/projects/rapidftr/cards/grid?color_by=type&filters[]=[Type][is][Story]&filters[]=[Type][is][Defect]&filters[]=[RFTR_Release][is][%28Previous+Release%29]&filters[]=[RFTR_Release][is][%28Current+Release%29]&group_by[lane]=automation+status&lanes=+%2CReady%2CIn+progress%2CCompleted&style=grid&tab=Automation+Wall) has items ready for automation)
+1. <b>"Create a Mingle Account":https://github.com/rapidftr/RapidFTR/wiki/Mingle-Sign-Up (one-time setup) </b>
+2. <b>Sign-in </b>using your account 
+3. <b>View the "Development Wall":https://minglehosting.thoughtworks.com/rapidftr/projects/rapidftr/cards/grid?color_by=platform&filters[]=[Type][is][Story]&filters[]=[Type][is][Defect]&filters[]=[RFTR_Release][is][1185]&filters[]=[RFTR_Release][is][1645]&group_by[lane]=status&lanes=New%2CIn+Analysis%2CReady+for+Dev%2CIn+Dev%2CReady+for+Merge%2CIn+QA%2CReady+for+Acceptance%2CAccepted%2CParked&tab=Public&tagged_with=public </b>(Note: The "Automation Wall":https://minglehosting.thoughtworks.com/rapidftr/projects/rapidftr/cards/grid?color_by=type&filters[]=[Type][is][Story]&filters[]=[Type][is][Defect]&filters[]=[RFTR_Release][is][%28Previous+Release%29]&filters[]=[RFTR_Release][is][%28Current+Release%29]&group_by[lane]=automation+status&lanes=+%2CReady%2CIn+progress%2CCompleted&tab=Automation+Wall has items requiring automation by QAs/ Devs
+4. <b> Mingle lanes explained </b>- <b>Always</b> pick-up stories from the <b>'Ready for Dev'</b> lane in the <b>"Development Wall":https://minglehosting.thoughtworks.com/rapidftr/projects/rapidftr/cards/grid?color_by=platform&filters[]=[Type][is][Story]&filters[]=[Type][is][Defect]&filters[]=[RFTR_Release][is][1185]&filters[]=[RFTR_Release][is][1645]&group_by[lane]=status&lanes=New%2CIn+Analysis%2CReady+for+Dev%2CIn+Dev%2CReady+for+Merge%2CIn+QA%2CReady+for+Acceptance%2CAccepted%2CParked&tab=Public&tagged_with=public </b> and 'Ready' lane in the "Automation Wall":https://minglehosting.thoughtworks.com/rapidftr/projects/rapidftr/cards/grid?color_by=type&filters[]=[Type][is][Story]&filters[]=[Type][is][Defect]&filters[]=[RFTR_Release][is][%28Previous+Release%29]&filters[]=[RFTR_Release][is][%28Current+Release%29]&group_by[lane]=automation+status&lanes=+%2CReady%2CIn+progress%2CCompleted&tab=Automation+Wall
+
 !https://minglehosting.thoughtworks.com/rapidftr/attachments/54b3ab35757be113db0a824e61138ffc/1948/Mingle.png!
 
-4. Sign-up for a story / defect / work-item to begin contributing (we refer to all work items as 'cards')
+5. <b>Begin Contributing </b>: Sign-up for a story / defect / work-item (we refer to all work items as 'cards')
+When you are logged-in, drag and drop the card that you are interested in to the 'In Dev' lane. 
+ALTERNATIVELY: Open the card, In the lower section, set 'Status' field to "In Dev" from drop-down and enter your name in the 'Assigned To' field.
 
+6.<b> Notify the RapidFTR Group of your sign-up using this format: </b>
+[Signup #StoryCardNumber] Story-Card-Title
+Example: [Signup #1821] Add System Log & CPIMS Audit Trail 
+where 1821 is the StoryCardNumber & "Add System Log & CPIMS Audit Trail" is the Story-Card-Title
+
+7. <b> When your development effort is Complete <b>, raise a <b>Pull Request</b> and move the card to the <b>'Ready for Merge' Lane </b>
 
 
  
