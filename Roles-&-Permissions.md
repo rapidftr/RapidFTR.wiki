@@ -1,6 +1,8 @@
 A Rapidftr user can be given limited/unlimited access to the system functionality based upon the permission given to the roles which he/she is assigned to. 
 
-## How can you create a Role:
+## List of Roles and their corresponding Permissions 
+
+## How to create a Role in the Web Application:
 
 1. Login into the application ( you should have permission to create a Role)
 2. Navigate to Users -> Roles -> Create Role button -> 
