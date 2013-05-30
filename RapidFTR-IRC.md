@@ -1,4 +1,4 @@
-# **IRC Clients**
+## **IRC Clients**
 [Colloquy](http://colloquy.info/downloads.html)
 
 [Pidgin](http://www.pidgin.im/)
