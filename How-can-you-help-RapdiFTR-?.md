@@ -2,7 +2,7 @@ There are a number of ways, technical and non-technical, that you can contribute
 
 * **Developer**
 
-* [Tester / Quality Analyst (QA)](https://github.com/rapidftr/RapidFTR/wiki/Contributing-as-a-Quality-Analyst)
+* **Tester / Quality Analyst**
 
 * **Business Analyst (BA)**
 
