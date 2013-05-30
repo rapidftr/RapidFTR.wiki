@@ -4,7 +4,7 @@ Go To "bit.ly/ftrbundle":http://bit.ly/ftrbundle for a full list of developer re
 
 Prospective and active contributors should join the mailing list at "RapidFTR Google Group":http://groups.google.com/group/rapidftr
 
-Or join us in IRC
+Or join us in "IRC":https://github.com/rapidftr/RapidFTR/wiki/RapidFTR-IRC
 
 ***
 
