@@ -1,9 +1,9 @@
-## **IRC Clients**
+### **IRC Clients**
 [Colloquy](http://colloquy.info/downloads.html)
 
 [Pidgin](http://www.pidgin.im/)
 
-##**Getting Started with IRC**
+### **Getting Started with IRC**
 1. Once you have your IRC client installed, join the server: " irc.freenode.net " and join the chatroom #rapidftr.
 2. Register your nickname. It helps people recognize you, protects your identity, and allows you to send private messages.
 
