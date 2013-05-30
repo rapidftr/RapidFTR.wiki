@@ -17,7 +17,7 @@ h2. General git contribution guidance
 
 Here's a proposed set of "Rules of the Road" for contributing to RapidFTR:
 
-* Contributions need to include good test coverage. If you need help with that reach out to a member of the rapidftr team. See https://github.com/rapidftr/RapidFTR/wiki/Testing-Strategy.
+* Contributions need to include good test coverage. If you need help with that reach out to a member of the rapidftr team. See "https://github.com/rapidftr/RapidFTR/wiki/Testing-Strategy":https://github.com/rapidftr/RapidFTR/wiki/Testing-Strategy.
 
 * Make your proposed change on a fork of the canonical rapidftr/RapidFTR repo, which can be found here: http://github.com/rapidftr/RapidFTR
 
