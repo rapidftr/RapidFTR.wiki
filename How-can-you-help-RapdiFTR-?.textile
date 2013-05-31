@@ -26,6 +26,9 @@ h3. Business Analyst (BA)
 ***
 
 h3. Documentation
+# Identify gaps in existing documentation (Wiki / RapidFTR.com / Manuals)
+# Create or update wiki documentation
+# Create or update user or operation manuals
 
 ***
 
