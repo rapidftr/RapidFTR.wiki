@@ -27,7 +27,8 @@ h3. How to get started
 
 * "Set up your workstation for development":https://github.com/rapidftr/RapidFTR/wiki#setting-up-your-workstation-for-development (For Technical Contributions)
 
-* Check out source code in "Github Repository for RapidFTR":https://github.com/rapidftr/RapidFTR <b>[OR] </b> Go To "bit.ly/ftrbundle":http://bit.ly/ftrbundle for a full list of developer resources.
+* Check out source code :  There are 2 seperate code repositories for web & mobile app 
+<b>  "Web App Github Repository":https://github.com/rapidftr/RapidFTR </b>  and <b>  "Mobile App Github Repository":https://github.com/rapidftr/RapidFTR---Android </b> 
 
 * Use Guidelines for [[Contributing to RapidFTR]] -  (For Technical Contributions)
 
