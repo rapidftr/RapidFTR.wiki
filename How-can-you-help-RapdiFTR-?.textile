@@ -15,7 +15,7 @@ h3. Tester / Quality Analyst
 # Look up the "Mingle Development Wall":https://minglehosting.thoughtworks.com/rapidftr/projects/rapidftr/cards/grid?color_by=platform&filters[]=[Type][is][Story]&filters[]=[Type][is][Defect]&filters[]=[RFTR_Release][is][1185]&filters[]=[RFTR_Release][is][1645]&group_by[lane]=status&lanes=New%2CIn+Analysis%2CReady+for+Dev%2CIn+Dev%2CReady+for+Merge%2CIn+QA%2CReady+for+Acceptance%2CAccepted%2CParked&tab=Public&tagged_with=public for stories in Ready for QA lane and can sign them up
 # Test the application 
 - Testing mobile app - Download the Android APK and test the various features of the application. Log defects if functionality does not work as per requirements 
-- Testing Web App -
+- Testing Web App -  Start a local instance of your rails server at "http://localhost:3000/login":http://localhost:3000/login and start testing.
 - Do a random sanity test OR test to ensure acceptance criteria of stories are met. Create defect cards and tag these as 'public'. If you need help with 'tagging' or creating a Mingle defect card please refer Mingle Help or write to rapidftr@googlegroups.com
 
 <u> Automated Testing </u>
