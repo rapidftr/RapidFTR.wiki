@@ -78,7 +78,7 @@ h3. Installing RapidFTR on Netbooks
 * [[Offline Installation on Ubuntu]]
 * [[Offline Installation on Windows]]
 
-h3. "Syncing Mobile and Netbook over Wifi":https://github.com/rapidftr/RapidFTR---Android/wiki/Wi-Fi-Connection-with-Laptops
+h3. "Sync Mobile and Netbook over Wifi":https://github.com/rapidftr/RapidFTR---Android/wiki/Wi-Fi-Connection-with-Laptops
 
 ***
 h3. API
