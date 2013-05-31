@@ -2,9 +2,10 @@ Listed below are the technical and non-technical roles through which you can con
 
 h3. Developer
 
-# Help develop Feature Components
-# Fix Defects
-# Address Tech Debt and other Technical Tasks
+# Develop Feature Components listed in the development wall
+# Fix Defects listed in the development wall
+# Address Tech Debt listed in the development wall 
+# Complete Technical Tasks listed in the development wall
 
 ***
 
