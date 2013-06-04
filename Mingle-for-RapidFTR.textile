@@ -13,9 +13,18 @@ h3. 7-Step process to using Mingle
 
 !https://minglehosting.thoughtworks.com/rapidftr/attachments/54b3ab35757be113db0a824e61138ffc/1948/Mingle.png!
 
-5. <b>Begin Contributing </b>: Sign-up for a story / defect / work-item (we refer to all work items as 'cards')
-When you are logged-in, drag and drop the card that you are interested in to the 'In Dev' lane. 
-ALTERNATIVELY: Open the card, In the lower section, set 'Status' field to "In Dev" from drop-down and enter your name in the 'Assigned To' field.
+5. <b>Begin Contributing </b>: Sign-up for a story / defect / work-item. All work items as referred to as 'cards'
+<b> CHOOSE 1 of the following THREE WAYS </b> Once you do this you will be able to assign a card to yourself and it will be moved from 'Ready to Dev' to 'In Dev'
+
+* <b> <u> Option 1 </u> </b> 
+- Defects: Open the defect card that you want to begin working on, then click the 'Start Fixing Defect' located at the top under the 'Edit', 'Print' & 'Copy To' buttons. 
+- Story: Open the defect card that you want to begin working on, then click the 'Start Development' located at the top under the 'Edit', 'Print' & 'Copy To' buttons. 
+
+* <b>  <u> Option 2 </u></b> 
+When you are logged-in with your own login ID, drag and drop the card that you are interested in to the 'In Dev' lane. 
+
+* <b> <u> Option 3 </u></b> 
+Open the card, In the lower section, set 'Status' field to "In Dev" from drop-down and enter your name in the 'Assigned To' field.
 
 6.<b> Notify the RapidFTR Group of your sign-up: </b> Only email-subject needed. No email body.
 In Subject Line type: [Signup #StoryCardNumber] Story-Card-Title
