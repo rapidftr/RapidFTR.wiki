@@ -14,9 +14,11 @@ h3. Learn More about RapidFTR
 - "Humanitarian Innovation Blog":http://www.humanitarianinnovation.org/blog/1431 
 - "RapidFTR Blog":http://rapidftr.com/blog
 
-h3. How to get started 
+h3. How can you Contribute ?
+ 
+Click "here to learn more":https://github.com/rapidftr/RapidFTR/wiki/How-can-you-help-RapdiFTR-%3F
 
-* Read about "How you can help RapidFTR":https://github.com/rapidftr/RapidFTR/wiki/How-can-you-help-RapdiFTR-%3F
+h3. How to get started 
 
 * Look up Work Items in Mingle - RapidFTR's Requirements repository 
 "Learn how to use":https://github.com/rapidftr/RapidFTR/wiki/Mingle-for-RapidFTR [[Mingle for RapidFTR]] (includes How to create a mingle account + sign-up for a work-item/story)
