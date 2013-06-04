@@ -34,7 +34,7 @@ wget -i /tmp/dependencies.txt
 * Ensure that you've downloaded the dependencies separately first
 * Make sure that gem installs do not install unnecessary documentation:(Skip if this fails)
 ```
-echo "gem: --no-ri --no-rdoc" > /etc/gemrc
+echo "gem: --no-ri --no-rdoc" tee /etc/gemrc
 ```
 * Now install some of the dependencies, just to generate the installer package:
 ```
