@@ -14,7 +14,7 @@ h3. Learn More about RapidFTR
 - "Humanitarian Innovation Blog":http://www.humanitarianinnovation.org/blog/1431 
 - "RapidFTR Blog":http://rapidftr.com/blog
 
-h3. How to get started
+h3. How to get started 
 
 * Read about "How you can help RapidFTR":https://github.com/rapidftr/RapidFTR/wiki/How-can-you-help-RapdiFTR-%3F
 
@@ -33,6 +33,8 @@ h3. How to get started
 <b>  "Web App Github Repository":https://github.com/rapidftr/RapidFTR </b>  and <b>  "Mobile App Github Repository":https://github.com/rapidftr/RapidFTR---Android </b> 
 
 * Use Guidelines for [[Contributing to RapidFTR]] -  (For Technical Contributions)
+
+<i> "How to get started" in other languages : ("Chinese":https://github.com/rapidftr/RapidFTR/wiki/Getting-Started-on-RapidFTR-%28Chinese%29) </i>
 
 ***
 
