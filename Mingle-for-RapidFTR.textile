@@ -18,7 +18,7 @@ h3. 7-Step process to using Mingle
 
 * <b> <u> Option 1 </u> </b> 
 - Defects: Open the defect card that you want to begin working on, then click the 'Start Fixing Defect' located at the top under the 'Edit', 'Print' & 'Copy To' buttons. 
-- Story: Open the defect card that you want to begin working on, then click the 'Start Development' located at the top under the 'Edit', 'Print' & 'Copy To' buttons. 
+- Story: Open the story card that you want to begin working on, then click the 'Start Development' located at the top under the 'Edit', 'Print' & 'Copy To' buttons. 
 
 * <b>  <u> Option 2 </u></b> 
 When you are logged-in with your own login ID, drag and drop the card that you are interested in to the 'In Dev' lane. 
