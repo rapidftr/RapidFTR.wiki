@@ -16,8 +16,7 @@
 
 * IntelliJ IDEA 11 or later (OR) Eclipse ADT plugin for android is also fine.
  
-### [CI Environment](https://github.com/rapidftr/RapidFTR---Android/wiki/CI-Environment) - TeamCity v7.1.4 & Travis CI
+### [CI Environment](https://github.com/rapidftr/RapidFTR---Android/wiki/CI-Environment) - TeamCity v7.1.4
 
 ### Requirements Repository
-
 * [Mingle](https://github.com/rapidftr/RapidFTR/wiki/Mingle-for-RapidFTR) - v13.2.1
