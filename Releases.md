@@ -1,9 +1,10 @@
 ### `Latest Development Version`
 
-* **WARNING:** These are development snapshots, they may be unstable, use at your own risk.
+ **WARNING:** The following 2 artifacts are development snapshots, they may be unstable, use at your own risk.
 * [Android APK](http://ec2-54-224-119-2.compute-1.amazonaws.com:8111/repository/download/bt4/.lastSuccessful/rapidftr-android.apk )
 * [Windows Installer](http://ec2-54-224-119-2.compute-1.amazonaws.com:8111/repository/download/bt17/.lastSuccessful/RapidFTR.msi)
 
+**Stable artifacts available for download**
 ### `[2013-04-15] Server 1.0.0`
 
 * [Windows installer](http://ec2-54-224-119-2.compute-1.amazonaws.com:8111/repository/download/bt18/.lastSuccessful/RapidFTR.msi)
