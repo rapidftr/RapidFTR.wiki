@@ -1,11 +1,12 @@
-Listed below are the technical and non-technical roles through which you can contribute.
+Listed below are the technical and non-technical roles through which you can contribute. You can choose to contribute in any area below, as per your interests and expertise.
 
 h3. Developer
 
-# Develop Feature Components listed in the development wall
-# Fix Defects listed in the development wall
-# Address Tech Debt listed in the development wall 
-# Complete Technical Tasks listed in the development wall
+Developers can check out the following tasks on the "Development wall in Mingle":https://github.com/rapidftr/RapidFTR/wiki/Mingle-for-RapidFTR
+# Feature Components
+# Fix Defects
+# Tech Debts
+# Technical Tasks
 
 ***
 
@@ -26,6 +27,9 @@ h3. Tester / Quality Analyst
 ***
 
 h3. Business Analyst (BA)
+# Check out stories on the "Mingle Development Wall":https://github.com/rapidftr/RapidFTR/wiki/Mingle-for-RapidFTR, and improve the story description or acceptance criteria, etc.
+# Drop an email to RapidFTR group, and pick up a new feature for discussion, analysis and story writing.
+# Help in Evangelising RapidFTR, Code Jams, and in ramping up new volunteers to RapidFTR.
 
 ***
 
