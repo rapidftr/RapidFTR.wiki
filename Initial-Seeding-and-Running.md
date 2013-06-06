@@ -52,7 +52,5 @@ This will add all the seed data (users and form sections)
 * To start the background scheduler, run:
 `bundle exec rake scheduler:restart`
 
-* To run all these in one go, run:
-`bundle exec rake app:run`
 
 Most of the time, you won't need the Scheduler (unless you're doing some work on the Scheduler). So its enough if you just start Solr, and henceforth just use `rails server` normally as in any rails project.
