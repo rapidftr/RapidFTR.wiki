@@ -33,7 +33,7 @@ echo "gem: --no-ri --no-rdoc" | sudo tee -a /etc/gemrc
 ```
 * Install Bundler
 ```
-sudo gem install bundler -v "1.2.5"
+sudo gem install bundler -v "1.3.5"
 ```
 * Make sure nginx configuration is writable by admin:
 ```
