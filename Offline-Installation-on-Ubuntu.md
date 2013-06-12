@@ -19,7 +19,7 @@ In some situations, we may need to install RapidFTR in places where there is no 
 
 * Download LXC and its dependencies:
 ```
-apt-get --print-uris --yes install lxc | grep ^\' | cut -d\' -f2 | xargs wget
+apt-get --print-uris --yes install lxc | grep ^\\' | cut -d\\' -f2 | xargs wget
 ```
 
 * Download rapidftr-x.y.deb from the [[Releases]] page
