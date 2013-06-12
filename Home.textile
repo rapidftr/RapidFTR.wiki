@@ -52,6 +52,7 @@ h3. Functional & Technical Overview of Feature Modules
 * "Roles and Permissions":https://github.com/rapidftr/RapidFTR/wiki/Roles-&-Permissions
 * [[Security]]
 * [[Server to Server Synchronization]]
+* [[Case Management Integration]]
 
 ***
 
