@@ -66,9 +66,9 @@ h3. Strategy, Design, and stuff
 h3. Setting up Your Workstation for Development
 
 h4. RapidFTR Web App Development
-* [[Install and run RapidFTR on OSX]]
-* [[Install and run RapidFTR on Linux]]
-* [[Install and run RapidFTR on Windows]]
+* [[Develop RapidFTR on OSX]]
+* [[Develop RapidFTR on Linux]]
+* [[Develop RapidFTR on Windows]]
 * [[Initial Seeding and Running]]
 
 h4. RapidFTR Android Client Development
