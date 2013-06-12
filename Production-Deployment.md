@@ -107,7 +107,7 @@ And make the following changes:
 ## Deploying to the Web Server
 
 * Checkout the **LATEST** RapidFTR code (either in your local machine, or in the CI). We always need the **LATEST** codebase to perform the deployment, even if you're deploying older releases.
-* Run these commands to perform the deployment:
+* Run this command to perform the deployment:
 ```
 cap 
   -S deploy_server=<server name or IP address>
