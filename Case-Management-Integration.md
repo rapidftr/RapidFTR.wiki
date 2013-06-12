@@ -14,7 +14,7 @@ The idea is to expose the child data via an explicit api that the Case Managemen
 
 The current thought process exposes a 1 way operation -> i.e. a CMS can export data out of rapidFTR, but cannot import data back into it.  Going down the 2-way route would move rapidFTR into the realms of case management and so we’ve been exploring an alternative. Since CPIMS seems to generally be used as a data warehouse/reporting system in most instances, we could recommend that it continue to be used in this read-only type mode.  RapidFTR would then act as the sole data collection tool, meaning no data would be changed in the CMS, only viewed. This removed the requirement for importing data back into RapidFTR and allows us to expose a 1 way export api. 
 
-Note. RapidFTR already had an API that was being used by the mobile application, the work done was just to standardise the api and move the existing calls into an 'api' namespace. This also meant updating the mobile application to consume the new/moved api.
+Note. RapidFTR already had an [API](https://github.com/rapidftr/RapidFTR/wiki/API-Overview) that was being used by the mobile application, the work done was just to standardise the api and move the existing calls into an 'api' namespace. This also meant updating the mobile application to consume the new/moved api.
 In order to support backwards compatibility, the old api calls were left in the code; this is important as we still have an older version of rapidFTR currently deployed in the field. We can now upgrade the server for these installations without being forced to upgrade the mobile apps in parallel. However, once the phones have been upgraded, the old calls need to be removed from the codebase.
 
 ### short term
