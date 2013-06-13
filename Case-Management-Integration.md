@@ -27,4 +27,4 @@ The stop gap solution involves an option added to the RapidFTR UI which exports 
 
 ## API Documentation
 
-the technical documentation of the API can be found on [apigee](https://apigee.com/rapidftr/console/rapidftr). The page lists all of the available end points and is an interactive site that allows you to interact with the API and see the returned results in the browser.
+The technical documentation of the API can be found on [apigee](https://apigee.com/rapidftr/console/rapidftr). The page lists all of the available end points and is an interactive site that allows you to interact with the API and see the returned results in the browser.
