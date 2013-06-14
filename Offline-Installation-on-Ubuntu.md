@@ -26,13 +26,13 @@ apt-get --print-uris --yes install lxc | grep ^\\' | cut -d\\' -f2 | xargs wget
 
 ## Copying to a CD or USB
 
-* Copy all the downloaded deb files from above two steps (including rapidftr-x-y.deb) to a CD and distribute it
+* Copy all the downloaded deb files from above two steps (including rapidftr-x-y.deb) to a CD or USB and distribute it
 
 ## In the Target Ubuntu NetBook
 
 In the target netbook, now RapidFTR can be installed even without any internet connectivity.
 
-* Install everything
+* Install LXC and its dependencies
 ```
 dpkg -i *.deb
 ```
