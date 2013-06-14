@@ -1,22 +1,20 @@
 RapidFTR will serve as a replacement to paper forms for registering data in times of emergency. Data entry can be done via forms both on the mobile and on the web. Currently RapidFTR is exclusively used to register unaccompanied and separated children, in times of emergency; thereby helping in the process of family tracing. Linking with Case Management Systems provides for managing the data collected. RapidFTR is currently managed by CPIMS to follow up on the reunited children. 
 
 ## Form Types
-bundled (pre packaged form like basic identity) 
-photo and audio separate form
-config
-follow up
+Forms are configurable in RapidFTR. But to get primary data into the system as quickly as possible, RapidFTR comes pre-packaged with 9 forms, a digital replica of the current paper forms used on-field for registration. The 6 follow up forms, hidden by default, are specific to the CPIMS integration.
 
 ##Creating Forms
-A user with permission to "Manage Forms" can create a form and add fields on the web. Providing form name in base language is mandatory. Description and help text can be optionally provided and these will be visible and helpful while registering children on the web. Fields can be of type Text Field, Text Area, Check boxes, Select drop down, Radio button,Numeric Field or Date Field. A field can be edited, deleted and also > moved to another form. 
+A user with permission to "Manage Forms" can create a form and add fields on the web. Providing form name in base language is mandatory. Description and help text can be optionally provided and these will be visible and helpful while registering children on the web. Fields can be of type Text Field, Text Area, Check boxes, Select drop down, Radio button,Numeric Field or Date Field. A field can be edited, deleted and also _moved to another form_. Multimedia files like photo and audio can also be associated as part of a child record, but these are not configurable fields. Currently there is a separate "Photos and Audio" form where a maximum of 5 photos and 1 audio can be uploaded at a time. There is no limit on the number of photos and audio associated with a child record.
 
 ##Parity on web and mobile
 Sync All
 
-### Current functionality offered
-##Multi-language support
+## Current functionality offered
+###Multi-language support
 RapidFTR offers support for English, Russian, Chinese, Spanish, Arabic and French through Internationalization. On create/edit of forms and fields, the web also offers support to add translations.
 
-##Visibility (Hide option)
+###Visibility (Hide option)
+A form once created can not be deleted. But can be hidden from the Child Registration screens on the web as well as the mobile by enabling the "Hide" option on Form Listing Page. Fields can be deleted permanently and in addition have the Hide property which can be done by enabling the "Hide " option on the required form section index page.
 
 ##Future functionality
 Permissions or lack thereof at this time (All forms are visible to all users. Not limited by roles at this time)
