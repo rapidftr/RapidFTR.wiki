@@ -78,6 +78,7 @@ h4. RapidFTR Android Client Development
 ***
 h3. Demo / UAT / Production Environment Set Up
 * "Demo/ UAT / Production Deployment":https://github.com/rapidftr/RapidFTR/wiki/Production-Deployment
+* [[Upgrading from v1.0 to v1.1]]
 * [[Troubleshooting Production]]
 * [[Production Failover Setup]]
 
