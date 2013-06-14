@@ -23,5 +23,4 @@ sudo apt-get --purge autoremove
 sudo rm -Rf /etc/nginx
 ```
 
-0. Now follow instructions in [[Production-Deployment]]
-
+0. Now follow instructions in [[Production-Deployment]] **EXCEPT** installing CouchDB. Do not Re-install CouchDB at all, because then **you will lose production data**. So ignore anything related to CouchDB in the [[Production Deployment]] page when you upgrade.
