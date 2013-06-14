@@ -33,7 +33,7 @@ The user with this permission can create/edit/view roles that needs to be part o
 The user with this permission can add Admin contact information/View System logs/Highlight fields/Manage server Synchronization Users.
 
 ## Roles Created as part of Data Feed
-Few roles with specific permissions are created in the seed data as specified in the image here [https://minglehosting.thoughtworks.com/rapidftr/attachments/e381d413920d3bee93f1ae3504b3e853/1961/Roles_Permission.jpg](Roles & Permission)
+Few roles with specific permissions are created in the seed data as specified in the image here [Roles & Permission](https://minglehosting.thoughtworks.com/rapidftr/attachments/e381d413920d3bee93f1ae3504b3e853/1961/Roles_Permission.jpg)
 
 ## Roles Framework implementation
 
