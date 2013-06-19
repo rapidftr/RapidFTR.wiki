@@ -83,11 +83,11 @@ h3. Demo / UAT / Production Environment Set Up
 * [[Production Failover Setup]]
 
 h3. Installing RapidFTR on Netbooks
-* [[Installation on Ubuntu]]
-* [[Installation on Windows]]
+* [[Installing on Ubuntu]]
+* [[Installing on Windows]]
 
 h3. Sync Mobile and Netbook over Wifi
-* [[Wi-Fi-Connection-with-Laptops]]
+* [[Wi-Fi Connection with Laptops]]
 
 ***
 h3. API
