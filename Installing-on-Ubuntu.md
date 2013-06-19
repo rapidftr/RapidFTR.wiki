@@ -15,6 +15,11 @@ sudo apt-get install lxc
 sudo dpkg -i <downloaded-deb-file>
 ```
 
+## Offline Installation
+
+* Software packages in Ubuntu are managed using `apt-get`, which requires an internet connection to run
+* RapidFTR Installer can be copied and run offline in any machine, provided the Software Requirements are met in the machine
+
 ## Hardware Requirements
 
 Following are the minimum hardware requirements:
