@@ -12,11 +12,14 @@
 * [Firefox](http://getfirefox.com)
 * Either Google Chrome or Firefox required since we don't support Internet Explorer
 
-### RapidFTR Installer
+### RapidFTR Windows Installer
 
 * Get the RapidFTR installer from the [[Releases]] page
+* Once you've installed all the pre-requisites, run the RapidFTR installer
 
-**NOTE**: If you're installing offline, then download and copy all these software to the machine where you are installing.
+## Offline Installation
+
+* If you're installing offline, then download and copy all the software requirements and the RapidFTR Windows Installer using any medium (CD/USB/etc). You can install them one-by-one on the target offline machine
 
 ## Hardware Requirements
 
