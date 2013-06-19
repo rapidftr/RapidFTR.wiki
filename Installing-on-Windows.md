@@ -18,7 +18,9 @@
 
 **NOTE**: If you're installing offline, then download and copy all these software to the machine where you are installing.
 
-## Hardware Requirements (Minimum)
+## Hardware Requirements
+
+Following are the minimum hardware requirements:
 
 * 1 Ghz Processor
 * 2 GB RAM
