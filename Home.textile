@@ -86,9 +86,6 @@ h3. Installing RapidFTR on Netbooks
 * [[Installing on Ubuntu]]
 * [[Installing on Windows]]
 
-h3. Sync Mobile and Netbook over Wifi
-* [[Wi-Fi Connection with Laptops]]
-
 ***
 h3. API
 
