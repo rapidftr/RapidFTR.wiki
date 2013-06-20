@@ -2,7 +2,7 @@ Here are the list of RapidFTR releases. For installation instructions, please re
 * [[Installing on Windows]]
 * [[Installing on Ubuntu]]
 
-**Note**: If any of the below links as you to Login, just click **Login as a Guest User** instead
+**Note**: If any of the below links asks you to Login, just click the **Login as a Guest User** link instead
 
 ### `Latest Development Version`
 
