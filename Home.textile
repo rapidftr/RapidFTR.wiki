@@ -16,7 +16,7 @@ h3. Learn More about RapidFTR
 
 h3. How can you Contribute ?
  
-Click "here to learn more":https://github.com/rapidftr/RapidFTR/wiki/How-can-you-help-RapdiFTR-%3F
+Click "here to learn more":https://github.com/rapidftr/RapidFTR/wiki/How-can-you-help-RapidFTR-%3F
 
 h3. How to get started 
 
