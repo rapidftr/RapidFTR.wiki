@@ -54,7 +54,7 @@ This will add all the seed data (users and form sections)
 
 Most of the time, you won't need the Scheduler (unless you're doing some work on the Scheduler). So its enough if you just start Solr, and henceforth just use `rails server` normally as in any rails project.
 
-## Accesssing the server:
+## Accessing the server:
 
 * Open your browser and go to `http://localhost:3000`
 * Here are a list of pre-configured usernames and passwords that you can use:
