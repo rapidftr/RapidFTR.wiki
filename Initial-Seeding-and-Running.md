@@ -52,5 +52,12 @@ This will add all the seed data (users and form sections)
 * To start the background scheduler, run:
 `bundle exec rake scheduler:restart`
 
-
 Most of the time, you won't need the Scheduler (unless you're doing some work on the Scheduler). So its enough if you just start Solr, and henceforth just use `rails server` normally as in any rails project.
+
+## Accesssing the server:
+
+* Open your browser and go to `http://localhost:3000`
+* Here are a list of pre-configured usernames and passwords that you can use:
+  * rapidftr/rapidftr (administrator account, can only administer the system, cannot view any data)
+  * field_admin/field_admin (can view and export data, cannot collect or edit the data)
+  * field_worker/field_worker (can only collect data)
