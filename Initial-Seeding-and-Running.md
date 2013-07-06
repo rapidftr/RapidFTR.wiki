@@ -41,6 +41,8 @@ This will add all the seed data (users and form sections)
 * To run cucumber browser tests:
 `RAILS_ENV=cucumber bundle exec rake cucumber:browser`
 
+Note that the Cucumber browser tests require the [Firefox web browser](http://www.mozilla.org/en-US/firefox/) to be installed.
+
 ## Running the server:
 
 * Like any Rails project, run:
