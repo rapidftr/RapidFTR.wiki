@@ -1,6 +1,6 @@
 *TESTED ON WINDOWS XP SP3*
 
-* Install the following software. Refer to the footnotes in [[Offline Installation on Windows]] for the latest download links.
+* Install the following software. Refer to the software requirements in [Installing On Windows](https://github.com/rapidftr/RapidFTR/wiki/Installing-on-Windows) for the latest download links.
   * RailsInstaller
   * CouchDB
   * ImageMagick
