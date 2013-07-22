@@ -144,3 +144,36 @@ A clear and standard directory structure will be created in the target Web Serve
       * production.log - Logs from the RapidFTR rails application
       * rapidftr-scheduler.output - Scheduler log
     * bundle/ - all shared ruby gems used for by RapidFTR
+
+## Deploying multiple instances on same server
+
+* See the [Deploying to the Web Server](#deploying-to-the-web-server) section above for basic deployment instructions
+* Now, to deploy multiple instances on the same server, change the `server_name` and `rails_env` parameter for each instance.
+* Example scenario:
+  * First instance (for example - uganda.rapidftr.com):
+    ```
+    cap 
+      -S deploy_server=<server name or IP address>
+      -S deploy_user=<user name to login to the server>
+
+      -S server_name=uganda.rapidftr.com 
+      -S rails_env=uganda 
+      ....
+      ....
+      deploy
+    ```
+  * Second instance (for example - sudan.rapidftr.com):
+    ```
+    cap 
+      -S deploy_server=<SAME SERVER>
+      -S deploy_user=<SAME USER>
+
+      -S server_name=sudan.rapidftr.com 
+      -S rails_env=sudan 
+
+      ....
+      ....
+      deploy
+    ```
+* **Note**: When giving `rails_env` - please do not use the following reserved names. Your deployed instance will not function properly if you use any of these: `test` `uat` `android` `cucumber` `standalone` `development`
+* **Note 2**: You may want to create different CouchDB username/password for each instance, but that is not mandatory. Check the *Edit CouchDB file* instructions at the top, it has instructions for one `admin` user, and you can create another user in the same way.
