@@ -147,7 +147,7 @@ A clear and standard directory structure will be created in the target Web Serve
 
 ## Deploying multiple instances on same server
 
-* See the [Deploying to the Web Server](deploying-to-the-web-server) section above for basic deployment instructions
+* See the **Deploying to the Web Server** section above for basic deployment instructions
 * Now, to deploy multiple instances on the same server, change the `server_name` and `rails_env` parameter for each instance.
 * Example scenario:
   * First instance (for example - uganda.rapidftr.com):
