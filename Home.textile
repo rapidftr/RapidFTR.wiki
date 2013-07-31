@@ -16,6 +16,8 @@ h3. Learn More about RapidFTR
 
 h3. How can you Contribute ?
  
+You can contribute towards RapidFTR through a variety of roles - Developers, Quality Analysts, Business Analysts, UI/UX / Web Designers, Documentation Specialists and more.
+
 Click "here to learn more":https://github.com/rapidftr/RapidFTR/wiki/How-can-you-help-RapidFTR-%3F
 
 h3. How to get started 
