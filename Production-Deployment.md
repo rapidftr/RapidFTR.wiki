@@ -103,6 +103,12 @@ And make the following changes:
   sudo ufw allow 5984
   sudo ufw allow 6984
   ```
+  ## NOTE: In case of self-signed certificates, it needs to be added to the [RapidFTR---Android](https://github.com/rapidftr/RapidFTR---Android) code. 
+* Copy the public key and add it to rapidftr-android/res/raw. 
+* Modify the pom.xml[RapidFTR---Android/RapidFTR-Android/pom] file, add another <execution> with the <file> pointing to the public key certificate created earlier.
+* This step is unnecessary if wildcard certificates are acquired for rapidftr.com
+
+
 
 ## Deploying to the Web Server
 
