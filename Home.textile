@@ -62,7 +62,6 @@ h3. Functional & Technical Overview of Feature Modules
 h3. Strategy, Design, and stuff
 
 * [[Testing Strategy]]
-* "API Overview":http://wiki.github.com/rapidftr/RapidFTR/api-overview
 * "Build Server":http://ec2-54-224-119-2.compute-1.amazonaws.com:8111/login.html
 
 ***
