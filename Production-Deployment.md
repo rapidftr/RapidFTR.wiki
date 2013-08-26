@@ -153,10 +153,10 @@ A clear and standard directory structure will be created in the target Web Serve
 
 ## Deploying multiple instances on same server
 
-It is easily possible to deploy multiple instances of RapidFTR in the same server. You only have to modify two parameters for each instance: the Domain Name and RAILS_ENV.
+It is easily possible to deploy multiple instances of RapidFTR in the same server. You only have to modify three parameters for each instance: **Domain Name**, **RAILS_ENV** and **solr_port**.
 
 * See the **Deploying to the Web Server** section above for basic deployment instructions
-* Now, to deploy multiple instances on the same server, change the `server_name` and `rails_env` parameter for each instance.
+* Now, to deploy multiple instances on the same server, change the `server_name`, `rails_env` and `solr_port` parameters for each instance.
 * Example scenario:
   * First instance (for example - uganda.rapidftr.com):
     ```
@@ -166,6 +166,7 @@ It is easily possible to deploy multiple instances of RapidFTR in the same serve
 
       -S server_name=uganda.rapidftr.com 
       -S rails_env=uganda 
+      -S solr_port=8983 
       ....
       ....
       deploy
@@ -178,6 +179,7 @@ It is easily possible to deploy multiple instances of RapidFTR in the same serve
 
       -S server_name=sudan.rapidftr.com 
       -S rails_env=sudan 
+      -S solr_port=8984
 
       ....
       ....
