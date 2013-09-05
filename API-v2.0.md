@@ -19,6 +19,8 @@ For the complete API documentation take a look at the [Apigee interactive consol
 
 This Wiki shall only list the usage of the APIs. Please refer to the Apigee interactive console for the actual request/response formats, since that is more interactive.
 
+Login Credentials for Apigee: username -  calendar.rapidftr@gmail.com, password - r@p1dftr
+
 ### POST `/api/login`
 
 Entry point for using the API. First call this and save the cookie returned.
