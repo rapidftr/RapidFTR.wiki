@@ -4,6 +4,10 @@
 * You have installed Ruby, CouchDB and all other necessary software (follow the instructions for OSX, Windows or Linux in the wiki)
 * You have run `bundle install` to install all the gems
 
+## Start CouchDB:
+
+On the command line, execute the command `couchdb`. This should start couchdb. 
+
 ## If you have not yet created admin username/password for CouchDB:
 
 * Either run:
@@ -14,13 +18,19 @@
 * Go to: `localhost:5984/_utils` (assuming that's where your CouchDB is running)
   * On the right bottom you should see "Welcome to Admin Party! Every one is admin. Fix this!". Click on "Fix this!" to create your first admin user. 
   * And choose what username and password you want to use.
+  * If you instead see the "Sign-In" link at the bottom right, that means the username and password is already configured for your couchDB. Find out what it is!
 
 ## Once you have a username/password for CouchDB:
 
-* Run:
+Run:
+
 `bundle exec rake db:create_couchdb_yml[<username>,<password>]`
 
-That will create the CouchDB configuration file at `config/couchdb.yml`
+For Example (assuming 'rapidftr' is the username and password): 
+
+`bundle exec rake "db:create_couchdb_yml[rapidftr,rapidftr]"`
+
+That will create the CouchDB configuration file at `config/couchdb.yml`. You can check if the username and password is stored in this file (by opening this file in a text editor).
 
 ## Seeding the Database
 
