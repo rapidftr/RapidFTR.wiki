@@ -20,7 +20,7 @@ Here are the list of RapidFTR releases. For installation instructions, please re
 ### `[2013-04-15] Android 1.0.0+server1.0`
 
 * Compatible with Server 1.x
-* [Android apk](http://ec2-54-224-119-2.compute-1.amazonaws.com:8111/repository/download/bt10/.lastFinished/rapidftr-android.apk )
+* [Android apk](http://ec2-54-224-119-2.compute-1.amazonaws.com:8111/repository/download/bt22/.lastFinished/rapidftr-android.apk )
 
 ### `[2013-02-13] Server 0.9.0`
 
