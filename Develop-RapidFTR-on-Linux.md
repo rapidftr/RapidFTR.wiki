@@ -29,6 +29,6 @@ sudo apt-get install couchdb
 rvm install 1.9.3-p392 --patch railsexpress
 ```
 * Clone this RapidFTR git repo(http://github.com/rapidftr/RapidFTR).
-* Run `rvm --create use 1.9.3@rapidftr`
+* Run `rvm --create use 1.9.3-p392@rapidftr`
 * Run `bundle install`
 * Follow [[Initial Seeding and Running]]
