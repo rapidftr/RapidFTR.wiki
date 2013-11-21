@@ -24,7 +24,6 @@ Here are the instructions to get up and running.
 * Once the Rails server is running on the VM the RapidFTR website can be accessed from the standard port via a web browser on the host machine (http://localhost:3000/)
 * CouchDB is automatically started on the VM and does not need to be started manually. It can be accessed from the standard port via a web browser on the host machine (http://localhost:5984/).
 * Shut down the server with Ctrl-C (or open a new terminal window, go to your working directory, and use `vagrant ssh` to open a new connection).
-* Run `rake` from /vagrant to see the test suite run and (hopefully) pass. You'll do this again whenever you think you've finished some work to be sure the test suite is passing.
 
 When you're finished working on RapidFTR for a bit, you'll want to shut down the box.
 
