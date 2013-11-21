@@ -18,8 +18,8 @@ Here are the instructions to get up and running.
 * `cd /vagrant`
 * `rvm --create use 1.9.3-p392@rapidftr`
 * `bundle install`
-* Follow the instructions for [[Initial Seeding and Running]] starting from `If you have not yet created admin username/password for CouchDB`
-  * The software will already be installed on the VM and CouchDB started automatically so the steps under `Make sure` and `Start CouchDB` are not necessary if using the VM
+* Follow the instructions for [[Initial Seeding and Running]] starting from _If you have not yet created admin username/password for CouchDB_
+  * The software will already be installed on the VM and CouchDB started automatically so the steps under _Make sure_ and _Start CouchDB_ are not necessary if using the VM
   * The commands should be run from the `/vagrant` folder on the VM
 * Once the Rails server is running on the VM the RapidFTR website can be accessed from the standard port via a web browser on the host machine (http://localhost:3000/)
 * CouchDB is automatically started on the VM and does not need to be started manually. It can be accessed from the standard port via a web browser on the host machine (http://localhost:5984/).
