@@ -14,6 +14,14 @@ This page contains instructions for creating and using a packaged VM (e.g. for u
 
 ## Using the packaged VM
 
-1. Obtain the packaged box file ('package.box') from the person who created it (via the instructions above)
-2. Copy the packaged box file to somewhere on your local file system
-3. Run `vagrant box add rapidftr package.box` to register the box with Vagrant (you will need to include the path to 'package.box' if it is not in the current directory)
+#### If the box is available on a web server:
+
+1. Run `vagrant box add precise32 http://www.someserver.com/package.box` to register the box with Vagrant (replace http://www.someserver.com/package.box with the actual path to the box)
+
+#### If the box is not available on a web server (e.g. it is on a USB stick, etc):
+
+1. Copy the packaged box file to somewhere on your local file system and run `vagrant box add precise32 package.box` to register the box with Vagrant (you will need to include the path to 'package.box' if it is not in the current directory)
+
+#### Then:
+
+2. Follow the instructions on the [development VM page](Using-a-VM-for-development) but add a `--no-provision`  argument when running the `vagrant up` command (e.g. `vagrant up --no-provision`). You will need to add this argument whenever you run the `vagrant up` command to prevent the packaged box from being re-provisioned.
