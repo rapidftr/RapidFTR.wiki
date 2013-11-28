@@ -4,7 +4,7 @@ The [development VM](Using-a-VM-for-development) uses the vanilla [Ubuntu Precis
 
 The advantage of this approach is that there is no need to create a special packaged box for RapidFTR and the Chef recipes can be easily updated in line with changes to the RapidFTR codebase (the Chef recipes are stored in the main RapidFTR repository). The disadvantage of this approach is that each person who uses the virtual machine has to download the RapidFTR dependencies (this is done automatically as part of the Chef provisioning).
 
-This page contains instructions for creating and using a packaged VM.
+This page contains instructions for creating and using a packaged VM for those who wish to.
 
 ## Creating a packaged VM
 
