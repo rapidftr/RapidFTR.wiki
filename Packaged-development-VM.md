@@ -6,10 +6,12 @@ The advantage of this approach is that there is no need to create a special pack
 
 This page contains instructions for creating and using a packaged VM for those who wish to.
 
-## Creating a packaged VM
+## Creating the packaged VM
 
 If a packaged box needs to be created (e.g. for use on a site that has limited / slow internet connectivity) it can be done as follows:
 
 1. Provision the virtual machine via the instructions on the [development VM page](Using-a-VM-for-development) up to and including the step to run `vagrant up` (the remaining steps will still need to be run by each person who uses the packaged box and should not be run to create the packaged box)
 2. Run `vagrant package` to convert the provisioned VM into a packaged box. This will create a file called 'package.box'
 3. TBC...
+
+## Using the packaged VM
