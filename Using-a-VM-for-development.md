@@ -4,7 +4,7 @@ The development VM is run using [Vagrant](http://vagrantup.com/), which uses [Vi
 
 Here are the instructions to get up and running.
 
-* [Set up Vagrant using these instructions](http://vagrantup.com/v1/docs/getting-started/index.html), stopping before running any command starting with `vagrant` (in the section "Your First Vagrant Virtual Environment") so that you have VirtualBox and Vagrant installed.
+* [Set up VirtualBox and Vagrant using these instructions](http://vagrantup.com/v1/docs/getting-started/index.html), stopping before running any command starting with `vagrant` (in the section "Your First Vagrant Virtual Environment") so that you have VirtualBox and Vagrant installed.
 * Clone the RapidFTR repository.
  `git clone git://github.com/rapidftr/RapidFTR.git`
  or for read-write access to your own fork, [fork](https://help.github.com/articles/fork-a-repo) the [RapidFTR repository](https://github.com/rapidftr/RapidFTR) and then
