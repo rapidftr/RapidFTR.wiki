@@ -1,6 +1,6 @@
-## CI Server
+## For Latest Notes
 
-The Windows Installer is being continuously generated in the CI server. The best place to look for **most updated way** to generate the installer is to look at the steps in the CI pipeline!
+The Windows Installer is being continuously generated in the CI server. The best place to look for the **most updated way** to generate the installer is the steps in the CI pipeline.
 
 ## Technical Decisions
 
