@@ -1,3 +1,7 @@
+## CI Server
+
+The Windows Installer is being continuously generated in the CI server. The best place to look for **most updated way** to generate the installer is to look at the steps in the CI pipeline!
+
 ## Technical Decisions
 
 * We are using [WiX Toolset](http://www.wixtoolset.org/) to generate the installer
