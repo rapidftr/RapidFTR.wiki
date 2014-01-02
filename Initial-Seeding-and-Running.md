@@ -56,7 +56,7 @@ Note that the Cucumber browser tests require the [Firefox web browser](http://ww
 ## Running the server:
 
 * Like any Rails project, run:
-`rails server`
+`bundle exec rails server`
 
 * To start Solr (required for searching), run:
 `bundle exec rake sunspot:clean_start`
@@ -64,7 +64,7 @@ Note that the Cucumber browser tests require the [Firefox web browser](http://ww
 * To start the background scheduler, run:
 `bundle exec rake scheduler:restart`
 
-Most of the time, you won't need the Scheduler (unless you're doing some work on the Scheduler). So its enough if you just start Solr, and henceforth just use `rails server` normally as in any rails project.
+Most of the time, you won't need the Scheduler (unless you're doing some work on the Scheduler). So its enough if you just start Solr, and henceforth just use `bundle exec rails server` normally as in any rails project.
 
 ## Accessing the server:
 
