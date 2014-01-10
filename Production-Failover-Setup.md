@@ -95,10 +95,14 @@ begin
   request = Net::HTTP::Post.new '/_replicate'
   request.content_type = 'application/json'
 
+  remote_auth = (remote_username && remote_password) ? "#{remote_username}:#{remote_password}@" : ""
+  remote_url  = "http://#{remote_auth}localhost:#{local_forwarding_port}"
+
   databases.each do |database|
     puts database unless quiet
+    request.basic_auth local_username, local_password if local_username && local_password
     request.body = {
-      "source" => "http://localhost:#{local_forwarding_port}/#{database}",
+      "source" => "#{remote_url}/#{database}",
       "target" => database
       }.to_json
     response = Net::HTTP.new("localhost", local_couch_port).start {|http| http.request(request) }
