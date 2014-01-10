@@ -74,12 +74,12 @@ Click "here to learn more":https://github.com/rapidftr/RapidFTR/wiki/How-can-you
 * [[Initial Seeding and Running]]
 
 #### RapidFTR Android Client Development
-* "Setting up your Development Environment":https://github.com/rapidftr/RapidFTR---Android/wiki/Project-setup
-* "Android Automated Testing":https://github.com/rapidftr/RapidFTR/wiki/Android-Edition
+* [Setting up your Development Environment](https://github.com/rapidftr/RapidFTR---Android/wiki/Project-setup)
+* [Android Automated Testing](https://github.com/rapidftr/RapidFTR/wiki/Android-Edition)
 
 ***
 ### Demo / UAT / Production Environment Set Up
-* "Demo/ UAT / Production Deployment":https://github.com/rapidftr/RapidFTR/wiki/Production-Deployment
+* [Demo/ UAT / Production Deployment](https://github.com/rapidftr/RapidFTR/wiki/Production-Deployment)
 * [[Upgrading from v1.0 to v1.1]]
 * [[Troubleshooting Production]]
 * [[Production Failover Setup]]
@@ -96,8 +96,8 @@ Click "here to learn more":https://github.com/rapidftr/RapidFTR/wiki/How-can-you
 
 ***
 ###  All RapidFTR Wiki Pages
-* Click through "here":https://github.com/rapidftr/RapidFTR/wiki/_pages. There's lots more to look at.
+* Click through [here](https://github.com/rapidftr/RapidFTR/wiki/_pages). There's lots more to look at.
 
 ***
 ### Archived Pages : Do Not Use
-* "Click here for Full List of Archived Pages":https://github.com/rapidftr/RapidFTR/wiki/Archived-Pages--:-Do-not-use
+* [Click here for Full List of Archived Pages](https://github.com/rapidftr/RapidFTR/wiki/Archived-Pages--:-Do-not-use)
