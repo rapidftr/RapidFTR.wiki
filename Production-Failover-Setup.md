@@ -22,6 +22,10 @@ ssh_user_and_port = nil
 databases = nil
 quiet = false
 identity_file_option = nil
+local_username = nil
+local_password = nil
+remote_username = nil
+remote_password = nil
 
 parser = OptionParser.new do |opts|
   opts.banner = "Usage: #{__FILE__} [options]"
@@ -66,6 +70,13 @@ parser = OptionParser.new do |opts|
           "Be quiet.") do |q|
     quiet = q
   end
+
+
+  opts.on("--local-username [USERNAME]", "Local CouchDB Username") { |u| local_username = u }
+  opts.on("--local-password [PASSWORD]", "Local CouchDB Password") { |p| local_password = p }
+
+  opts.on("--remote-username [USERNAME]", "Remote CouchDB Username") { |u| remote_username = u }
+  opts.on("--remote-password [PASSWORD]", "Remote CouchDB Password") { |p| remote_password = p }
 
   opts.on_tail("-h", "--help", "Show this message") do
     puts opts
