@@ -12,20 +12,20 @@ sudo adduser admin
 ```
 * Install the following core software:
 ```
-sudo apt-get update
-sudo apt-get install python-software-properties libxml2-dev libxslt1-dev build-essential git openjdk-7-jdk imagemagick openssh-server zlib1g-dev
+sudo apt-get -y update
+sudo apt-get -y install python-software-properties libxml2-dev libxslt1-dev build-essential git openjdk-7-jdk imagemagick openssh-server zlib1g-dev
 ```
 * Install latest CouchDB (1.3.x) from a PPA:
 ```
-sudo apt-add-repository ppa:nilya/couchdb-1.3
-sudo apt-get update
-sudo apt-get install couchdb
+sudo apt-add-repository -y ppa:nilya/couchdb-1.3
+sudo apt-get -y update
+sudo apt-get -y install couchdb
 ```
 * Install Ruby 1.9 and Nginx from a PPA:
 ```
-sudo apt-add-repository ppa:brightbox/ruby-ng
-sudo apt-get update
-sudo apt-get install nginx-full ruby1.9.3 passenger-common1.9
+sudo apt-add-repository -y ppa:brightbox/ruby-ng
+sudo apt-get -y update
+sudo apt-get -y install nginx-full ruby1.9.3 passenger-common1.9
 ```
 * Make sure all Ruby gems don't install unnecessary documentation:
 ```
