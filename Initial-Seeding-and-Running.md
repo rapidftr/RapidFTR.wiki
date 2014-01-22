@@ -32,6 +32,16 @@ For Example (assuming 'rapidftr' is the username and password):
 
 That will create the CouchDB configuration file at `config/couchdb.yml`. You can check if the username and password is stored in this file (by opening this file in a text editor).
 
+If you encounter the following error:
+
+```
+dlopen(.../.rvm/rubies/ruby-1.9.3-p392/lib/ruby/1.9.1/x86_64-darwin13.0.0/readline.bundle, 9): Library not loaded: @@HOMEBREW_PREFIX@@/opt/readline/lib/libreadline.6.2.dylib
+  Referenced from: .../.rvm/rubies/ruby-1.9.3-p392/lib/ruby/1.9.1/x86_64-darwin13.0.0/readline.bundle
+  Reason: image not found - .../.rvm/rubies/ruby-1.9.3-p392/lib/ruby/1.9.1/x86_64-darwin13.0.0/readline.bundle
+```
+
+Try running the commands `rvm pkg install readline` and `brew link readline`.
+
 ## Seeding the Database
 
 * Run:
