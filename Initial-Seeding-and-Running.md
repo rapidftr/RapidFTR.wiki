@@ -10,14 +10,16 @@ On the command line, execute the command `couchdb`. This should start couchdb.
 
 If you encounter the following error when installing couchdb through Homebrew:
 
-`Error: couchdb dependency icu4c was built with the following
+```
+Error: couchdb dependency icu4c was built with the following
 C++ standard library: libc++ (from clang)
 
 This is incompatible with the standard library being used
 to build couchdb: libstdc++ (from llvm)
 
 Please reinstall icu4c using a compatible compiler.
-hint: Check https://github.com/Homebrew/homebrew/wiki/C++-Standard-Libraries`
+hint: Check https://github.com/Homebrew/homebrew/wiki/C++-Standard-Libraries
+```
 
 Try installing for Macports.
 
