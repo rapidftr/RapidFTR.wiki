@@ -3,6 +3,21 @@ To get RapidFTR running on your machine while it&#39;s in a dev environment, you
 ### CouchDB
 * Preferred method is to install the Native Mac App directly from "Apache CouchDB Website":http://couchdb.apache.org/
 
+If you encounter the following error when installing couchdb through Homebrew:
+
+```
+Error: couchdb dependency icu4c was built with the following
+C++ standard library: libc++ (from clang)
+
+This is incompatible with the standard library being used
+to build couchdb: libstdc++ (from llvm)
+
+Please reinstall icu4c using a compatible compiler.
+hint: Check https://github.com/Homebrew/homebrew/wiki/C++-Standard-Libraries
+```
+
+Try installing for Macports.
+
 ### [Optional] Newer libxml2
 * Nokogiri, a dependency of webrat and cucumber, will complain about the version that comes with OSX.
 * If you use Macports, run: `port install libxml2`
