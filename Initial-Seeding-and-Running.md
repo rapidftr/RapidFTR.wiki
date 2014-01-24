@@ -26,10 +26,6 @@ Run:
 
 `bundle exec rake db:create_couchdb_yml[<username>,<password>]`
 
-For Example (assuming 'rapidftr' is the username and password): 
-
-`bundle exec rake "db:create_couchdb_yml[rapidftr,rapidftr]"`
-
 That will create the CouchDB configuration file at `config/couchdb.yml`. You can check if the username and password is stored in this file (by opening this file in a text editor).
 
 If you encounter the following error:
