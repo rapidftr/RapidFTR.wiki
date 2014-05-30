@@ -4,8 +4,8 @@ The development VM is run using [Vagrant](http://vagrantup.com/), which uses [Vi
 
 Here are the instructions to get up and running.
 
-* Install [VirtualBox](https://www.virtualbox.org/)
-* Install [Vagrant](http://docs.vagrantup.com/v2/installation/index.html)
+* Install [VirtualBox (version 4.2 or above)](https://www.virtualbox.org/)
+* Install [Vagrant (version 2 or above)](http://docs.vagrantup.com/v2/installation/index.html)
 * Download RapidFTR Source Code:
  `git clone git://github.com/rapidftr/RapidFTR.git`
 * Run `git submodule init && git submodule update`
