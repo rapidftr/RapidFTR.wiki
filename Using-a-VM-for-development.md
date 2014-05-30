@@ -8,6 +8,7 @@ Here are the instructions to get up and running.
 * Install [Vagrant](http://docs.vagrantup.com/v2/installation/index.html)
 * Download RapidFTR Source Code:
  `git clone git://github.com/rapidftr/RapidFTR.git`
+* Run `git submodule init && git submodule update`
 * From the folder where you just cloned RapidFTR, run `vagrant up` to download and boot the VM.
   * Beware, the box file is large. It should only have to download once.
   * The first time `vagrant up` is run the [Chef](http://www.opscode.com/chef/) recipes will be executed to provision the VM, this may take a lot of time.
