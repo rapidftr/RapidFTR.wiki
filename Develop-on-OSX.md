@@ -9,6 +9,7 @@ To get RapidFTR running on your machine while its in a dev environment, you'll n
 * CouchDB: `brew install couchdb`
 * LibXML2: `brew install libxml2`
 * ImageMagick: `brew install imagemagick`
+* NodeJS: `brew install node`
 * [JDK 1.7 or higher](//www.oracle.com/technetwork/java/javase/downloads/index.html)
 
 ### Ruby 1.9.3 via RVM
