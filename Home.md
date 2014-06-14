@@ -16,6 +16,6 @@ The web application is on <b> Ruby on Rails stack </b> and the current mobile ap
 
 * [RapidFTR Web](//github.com/rapidftr/RapidFTR)
 * [Android App](//github.com/rapidftr/RapidFTR---Android)
-* [Chef Scripts](//github.com/rapidftr/rapidftr-infrastructure)
+* [Infrastructure Scripts](//github.com/rapidftr/rapidftr-infrastructure)
 * [GitBook Guides](//github.com/rapidftr/guide)
 * [Issue Tracker for all repos](//github.com/rapidftr/tracker)
