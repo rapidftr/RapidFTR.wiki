@@ -7,11 +7,12 @@ To get RapidFTR running on your Linux machine while it's in a dev environment, y
 * Java
 * Git
 * Ruby 1.9.3 via RVM
+* NodeJS (not required for runtime or application logic, used only for the asset compilation)
 
 ### Install the following core software:
 
 ```
-sudo apt-get install libxml2-dev libxslt1-dev build-essential git openjdk-7-jdk imagemagick openssh-server zlib1g-dev
+sudo apt-get install libxml2-dev libxslt1-dev build-essential git openjdk-7-jdk imagemagick openssh-server zlib1g-dev nodejs
 ```
 
 ## CouchDB
