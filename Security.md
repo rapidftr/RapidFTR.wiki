@@ -1,6 +1,8 @@
+# Security
+
 Here are some security bits which we've covered in the current web/android app. Some of these will change/evolve as we play different features(offline login, multi server support etc,.)
 
-Hearing more about the security requirements from lead/partner agencies would help a lot to understand what we can/cannot implement. 
+Hearing more about the security requirements from lead/partner agencies would help a lot to understand what we can/cannot implement.
 
 <b> Information on Android security is documented [here](https://github.com/rapidftr/RapidFTR---Android/wiki/Security-Approach) </b>
 

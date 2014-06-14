@@ -1,9 +1,0 @@
-To run the JSpec tests of the API, start the rails server:
-
-@./script/server@
-
-Then go to:
-
-@http://localhost:3000/APITest/spec/dom.html@
-
-You should see all the JSpec tests pass
