@@ -12,6 +12,7 @@
 * [[Continuous Integration]]
 * [[Internationalization]]
 * [All Pages](_pages)
+* [History](_history)
 
 **Architecture**
 
