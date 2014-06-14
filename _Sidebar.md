@@ -3,6 +3,8 @@
 
 **Web**
 
+* [[Home]]
+* [All Pages](_pages)
 * [[Develop with Vagrant]] *(recommended)*
 * [[Develop on OSX]]
 * [[Develop on Linux]]
