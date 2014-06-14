@@ -5,7 +5,6 @@ To get RapidFTR running on your machine while its in a dev environment, you'll n
 * Install XCode from the Mac App Store
 * Install [Homebrew](//brew.sh)
 * Make sure Homebrew is configured properly: `brew doctor`
-  * It will tell you what else you need to fix to get homebrew up and running
 * CouchDB: `brew install couchdb`
 * LibXML2: `brew install libxml2`
 * ImageMagick: `brew install imagemagick`
