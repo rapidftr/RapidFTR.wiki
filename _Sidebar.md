@@ -1,5 +1,5 @@
 * [Wiki Organization](//github.com/rapidftr/RapidFTR/wiki/Wiki-Organization.md)
-* [How to Contribute](//github.com/rapidftr/tracker/blob/master/README.md)
+* [How to Contribute](//github.com/rapidftr/RapidFTR/wiki/How-to-Contribute.md)
 
 **Web**
 
