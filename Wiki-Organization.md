@@ -1,6 +1,6 @@
 # Wiki Organization
 
-There is a separate [Guide Repository](//github.com/rapidftr/guide) and corresponding [Website](//rapidftr.github.io/guide). And there are also the Wiki pages for each project. But when do you use the Wiki, and when do you use the Guide?
+There is a separate [Guide Repository](//github.com/rapidftr/guide) and corresponding [Guide Website](//rapidftr.github.io/guide). And there are also the Wiki pages for each project. But when do you use the Wiki, and when do you use the Guide?
 
 **Use the Wiki for:**
 
