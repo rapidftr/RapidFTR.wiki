@@ -1,0 +1,1 @@
+[Web](//github.com/rapidftr/RapidFTR/wiki) | [Android](//github.com/rapidftr/RapidFTR---Android/wiki) | [Chef](//github.com/rapidftr/rapidftr-infrastructure/wiki) | [Guides](//github.com/rapidftr/guide/wiki) | [Tracker](//github.com/rapidftr/tracker/blob/master/README.md)
