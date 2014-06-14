@@ -21,8 +21,9 @@
 * [[Case Management Integration]]
 * [[Versioning and Compatibility]]
 
-**Other Wikis**
+**All Wikis**
 
-* [Chef](//github.com/rapidftr/rapidftr-infrastructure/wiki)
+* [Web](//github.com/rapidftr/RapidFTR/wiki)
 * [Android](//github.com/rapidftr/RapidFTR---Android/wiki)
-* [Guides](//github.com/rapidftr/guide)
+* [Chef](//github.com/rapidftr/rapidftr-infrastructure/wiki)
+* [Guides](//github.com/rapidftr/guide/wiki)
