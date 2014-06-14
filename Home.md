@@ -1,6 +1,6 @@
 # RapidFTR Web
 
-This repository and wiki hosts the Web server and interface for RapidFTR. It is built using <b>Ruby on Rails</b>.
+This repository and wiki hosts the Web server and interface for RapidFTR. It is built using **Ruby on Rails**.
 
 ## About RapidFTR
 
