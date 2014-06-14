@@ -6,7 +6,7 @@ There is a separate [Guide Repository](//github.com/rapidftr/guide) and correspo
 
 * **Pre-Release**
 * Info required for Contributors. e.g. Architecture, Developer machine setup, etc.
-* Info which stays up-to-date, where old versions have little (or no) value. Wiki does store revisions if at all someone needs to look at the history
+* Info which is only always latest, where old versions have little (or no) value. Wiki does store revisions if at all someone needs to look at the history
 * Info that does not need to be packaged or made available offline
 * Each project (web, android, guides, chef) has its own wiki. But the `_Footer`, `Home` and the first/last links in the `_Sidebar` are same. This allows easy jumping between the wikis
 
