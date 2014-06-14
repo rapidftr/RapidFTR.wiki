@@ -12,7 +12,6 @@
 * [[Continuous Integration]]
 * [[Internationalization]]
 * [All Pages](_pages)
-* [Open Issues](https://github.com/rapidftr/tracker/issues?labels=Repo%3A+Web&milestone=&page=1&state=open)
 
 **Architecture**
 
