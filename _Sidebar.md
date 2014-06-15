@@ -1,5 +1,6 @@
 * [Wiki Organization](//github.com/rapidftr/RapidFTR/wiki/Wiki-Organization)
 * [How to Contribute](//github.com/rapidftr/RapidFTR/wiki/How-to-Contribute)
+* [Implementation Guides](//rapidftr.github.io/guide)
 
 **Web**
 
