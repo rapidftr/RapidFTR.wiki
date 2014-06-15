@@ -21,7 +21,7 @@
 * [[Security]]
 * [[Versioning and Compatibility]]
 
-**All Wikis**
+**Wikis**
 
 * [Web](//github.com/rapidftr/RapidFTR/wiki)
 * [Android](//github.com/rapidftr/RapidFTR---Android/wiki)
