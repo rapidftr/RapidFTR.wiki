@@ -16,10 +16,9 @@
 
 **Architecture**
 
-* [[User Scenarios]]
-* [[Security]]
 * [[Server-to-Server Synchronization]]
 * [[Case Management Integration]]
+* [[Security]]
 * [[Versioning and Compatibility]]
 
 **All Wikis**
