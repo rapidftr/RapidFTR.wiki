@@ -2,7 +2,7 @@
 
 This repository hosts the Web server and interface for RapidFTR. It is built using **Ruby on Rails**.
 
-The wiki contains Contributor information. For help as on Implementing RapidFTR for an emergency, check the [Guides](//rapidftr.github.io/guide).
+The wiki contains documentation for Contributors. For help as an Implementor deploying RapidFTR for an emergency, check the [Guides](//rapidftr.github.io/guide).
 
 ## About RapidFTR
 
