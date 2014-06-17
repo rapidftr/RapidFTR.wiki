@@ -1,3 +1,4 @@
+# Table of Contents
 * [Wiki Organization](//github.com/rapidftr/RapidFTR/wiki/Wiki-Organization)
 * [How to Contribute](//github.com/rapidftr/tracker/blob/master/README.md)
 * [Implementation Guides](//rapidftr.github.io/guide)
