@@ -2,8 +2,7 @@
 * [How to Contribute](//github.com/rapidftr/tracker/blob/master/README.md)
 * [Implementation Guides](//rapidftr.github.io/guide)
 
-**Web**
-
+## Web
 * [[Develop with Vagrant]] *(recommended)*
 * [[Develop on OSX]]
 * [[Develop on Linux]]
@@ -15,15 +14,13 @@
 * [All Pages](_pages)
 * [History](_history)
 
-**Architecture**
-
+## Architecture
 * [[Server-to-Server Synchronization]]
 * [[Case Management Integration]]
 * [[Security]]
 * [[Versioning and Compatibility]]
 
-**Components**
-
+## Components
 * [Web](//github.com/rapidftr/RapidFTR/wiki)
 * [Android](//github.com/rapidftr/RapidFTR---Android/wiki)
 * [Infrastructure](//github.com/rapidftr/rapidftr-infrastructure/wiki)
