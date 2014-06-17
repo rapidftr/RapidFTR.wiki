@@ -1,5 +1,5 @@
 ## [How to Contribute](//github.com/rapidftr/tracker/blob/master/README.md)
-   [Implementation Guides](//rapidftr.github.io/guide)
+## [Implementation Guides](//rapidftr.github.io/guide)
 
 ## Web
 * [[Develop with Vagrant]] *(recommended)*
