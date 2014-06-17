@@ -1,7 +1,5 @@
-# Table of Contents
-* [Wiki Organization](//github.com/rapidftr/RapidFTR/wiki/Wiki-Organization)
-* [How to Contribute](//github.com/rapidftr/tracker/blob/master/README.md)
-* [Implementation Guides](//rapidftr.github.io/guide)
+## [How to Contribute](//github.com/rapidftr/tracker/blob/master/README.md)
+## [Implementation Guides](//rapidftr.github.io/guide)
 
 ## Web
 * [[Develop with Vagrant]] *(recommended)*
@@ -21,8 +19,9 @@
 * [[Security]]
 * [[Versioning and Compatibility]]
 
-## Components
+## Other Links
 * [Web](//github.com/rapidftr/RapidFTR/wiki)
 * [Android](//github.com/rapidftr/RapidFTR---Android/wiki)
 * [Infrastructure](//github.com/rapidftr/rapidftr-infrastructure/wiki)
 * [Guides](//github.com/rapidftr/guide/wiki)
+* [Wiki Organization](//github.com/rapidftr/RapidFTR/wiki/Wiki-Organization)
