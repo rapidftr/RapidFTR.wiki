@@ -76,6 +76,7 @@ Please do see some of the older commits done by other developers for better unde
 h3. Running Tests
 
 * To run unit tests:
-```bundle exec rake spec jasmine:ci```
+```RAILS_ENV=test bundle exec rake spec```
 * To run cucumber tests:
-```bundle exec rake cucumber:all```
+```RAILS_ENV=cucumber bundle exec rake cucumber:headless```
+```RAILS_ENV=cucumber bundle exec rake cucumber:browser```
