@@ -1,13 +1,17 @@
 # Running Tests
 
-* `RAILS_ENV=test bundle exec rake spec`
-   will run the unit tests
-* `RAILS_ENV=cucumber bundle exec rake assets:precompile`
-  will compile all the javascript/stylesheets, to prepare for cucumber tests. this is done so that cucumber tests mimic production environment as closely as possible
-  * `RAILS_ENV=cucumber bundle exec rake cucumber:headless`
-    will run the cucumber headless tests
-  * `RAILS_ENV=cucumber bundle exec rake cucumber:browser`
-    will run the cucumber browser tests
+* Unit tests:
+
+        RAILS_ENV=test bundle exec rake spec
+
+* Cucumber tests:
+
+        # Prepare the cucumber environment to match production
+        RAILS_ENV=cucumber bundle exec rake app:reset assets:precompile
+        # Run headless tests
+        RAILS_ENV=cucumber bundle exec rake cucumber:headless
+        # Run browser tests
+        RAILS_ENV=cucumber bundle exec rake cucumber:browser
 
 ## Test Organization
 
