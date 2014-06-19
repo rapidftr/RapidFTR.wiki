@@ -6,8 +6,9 @@
 * [[Develop on OSX]]
 * [[Develop on Linux]]
 * [[Develop on Windows]]
-* [[Initial Seeding and Running]]
-* [[Testing Strategy]]
+* [[Running Tests]]
+* [[Default Seed Data]]
+* [[Common Errors]]
 * [[Continuous Integration]]
 * [[Internationalization]]
 * [All Pages](_pages)
