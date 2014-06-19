@@ -1,4 +1,4 @@
-## [Contributor Quickstart](//github.com/rapidftr/tracker/blob/master/README.md)
+## [Contribute](//github.com/rapidftr/tracker/blob/master/README.md)
 
 ## Web
 * [[Develop with Vagrant]] *(recommended)*
