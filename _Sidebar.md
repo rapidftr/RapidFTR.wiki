@@ -1,4 +1,6 @@
-## [Contribute](//github.com/rapidftr/tracker/blob/master/README.md)
+* [Contribute](//github.com/rapidftr/tracker/blob/master/README.md)
+* [Releases](//bit.ly/rapidftr)
+* [Guides](//rapidftr.github.io/guide)
 
 ## Web
 * [[Develop with Vagrant]] *(recommended)*
@@ -23,5 +25,5 @@
 * [Web](//github.com/rapidftr/RapidFTR/wiki)
 * [Android](//github.com/rapidftr/RapidFTR---Android/wiki)
 * [Infrastructure](//github.com/rapidftr/rapidftr-infrastructure/wiki)
-* [Implementor Guides](//github.com/rapidftr/guide/wiki)
+* [Guides](//github.com/rapidftr/guide/wiki)
 * [Wiki Organization](//github.com/rapidftr/RapidFTR/wiki/Wiki-Organization)
