@@ -13,6 +13,10 @@
         # Run browser tests
         RAILS_ENV=cucumber bundle exec rake cucumber:browser
 
+* We're having a few minor problems documented in [rapidftr/tracker#99](https://github.com/rapidftr/tracker/issues/99), any help is welcome. Until then, to run individual tests, use the long syntax:
+
+        RAILS_ENV=cucumber rake cucumber:<headless/browser> FEATURE=capybara_features/<xyz>.feature
+
 ## Test Organization
 
 Tests are split into:
