@@ -13,7 +13,7 @@ To get RapidFTR running on your machine while its in a dev environment, you'll n
 
 ### Ruby 1.9.3 via RVM
 * Follow [RVM install instructions](http://rvm.io/rvm/install/) to install RVM
-* You need Apple GCC to compile Ruby:
+* You need Apple GCC to compile Ruby, otherwise you'll face many weird errors when doing bundle install.
 
         brew tap homebrew/dupes
         brew install apple-gcc42
