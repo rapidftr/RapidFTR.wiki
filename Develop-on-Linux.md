@@ -34,4 +34,4 @@ rvm install 2.1.2 --patch railsexpress
 * Clone this RapidFTR git repo(http://github.com/rapidftr/RapidFTR).
 * Run `rvm --create use 2.1.2@rapidftr`
 * Run `bundle install`
-* Follow [[Initial Seeding and Running]]
+* Follow [[Running Tests]] and [[Default Seed Data]]
