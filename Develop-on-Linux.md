@@ -6,7 +6,7 @@ To get RapidFTR running on your Linux machine while it's in a dev environment, y
 * ImageMagick
 * Java
 * Git
-* Ruby 1.9.3 via RVM
+* Ruby 2.1.2 via RVM
 * NodeJS (not required for runtime or application logic, used only for the asset compilation)
 
 ### Install the following core software:
@@ -24,14 +24,14 @@ sudo apt-get update
 sudo apt-get install couchdb
 ```
 
-## Ruby 1.9.3 via RVM
+## Ruby 2.1.2 via RVM
 
 * Follow [RVM install instructions](https://rvm.io/rvm/install/)
-* Install Ruby 1.9.3 using rvm
+* Install Ruby 2.1.2 using rvm
 ```
-rvm install 1.9.3-p392 --patch railsexpress
+rvm install 2.1.2 --patch railsexpress
 ```
 * Clone this RapidFTR git repo(http://github.com/rapidftr/RapidFTR).
-* Run `rvm --create use 1.9.3-p392@rapidftr`
+* Run `rvm --create use 2.1.2@rapidftr`
 * Run `bundle install`
 * Follow [[Initial Seeding and Running]]
