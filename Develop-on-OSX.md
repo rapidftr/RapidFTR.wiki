@@ -32,4 +32,4 @@ To get RapidFTR running on your machine while its in a dev environment, you'll n
 
 * Run: `rvm --create use .`
 * Run: `bundle install`
-* Follow [[Initial Seeding and Running]]
+* Follow [[Running Tests]] and [[Default Seed Data]]
