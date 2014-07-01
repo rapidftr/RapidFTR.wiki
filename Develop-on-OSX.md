@@ -11,18 +11,18 @@ To get RapidFTR running on your machine while its in a dev environment, you'll n
 * NodeJS: `brew install node`
 * [JDK 1.7 or higher](//www.oracle.com/technetwork/java/javase/downloads/index.html)
 
-### Ruby 1.9.3 via RVM
+### Ruby 2.1.2 via RVM
 * Follow [RVM install instructions](http://rvm.io/rvm/install/) to install RVM
 * You need Apple GCC to compile Ruby, otherwise you'll face many weird errors when doing bundle install.
 
         brew tap homebrew/dupes
         brew install apple-gcc42
 
-* Install Ruby 1.9.3 by running the following command. The last `--patch railsexpress` will speed up Ruby a lot, but it is optional. You can safely omit the railsexpress patch if its not working in your machine.
+* Install Ruby 2.1.2 by running the following command. The last `--patch railsexpress` will speed up Ruby a lot, but it is optional. You can safely omit the railsexpress patch if its not working in your machine.
 
-        CC=/usr/local/bin/gcc-4.2 rvm install 1.9.3-p392 --with-gcc=gcc-4.2 --patch railsexpress
+        CC=/usr/local/bin/gcc-4.2 rvm install 2.1.2 --with-gcc=gcc-4.2 --patch railsexpress
         (OR)
-        CC=/usr/local/bin/gcc-4.2 rvm install 1.9.3-p392 --with-gcc=gcc-4.2
+        CC=/usr/local/bin/gcc-4.2 rvm install 2.1.2 --with-gcc=gcc-4.2
 
 * Clone the RapidFTR codebase:
 
