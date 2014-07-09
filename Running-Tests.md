@@ -1,5 +1,9 @@
 # Running Tests
 
+* Make sure Solr is running:
+
+        rake sunspot:restart
+
 * Unit tests:
 
         RAILS_ENV=test bundle exec rake spec
