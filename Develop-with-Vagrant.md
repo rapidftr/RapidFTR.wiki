@@ -31,7 +31,7 @@ The development VM is run using [Vagrant](http://vagrantup.com/), which uses [Vi
 Once you've got the VM up and provisioned in one machine, you don't really want to download everything again in another machine, especially in code jams! To quickly share the downloaded files across multiple machines, do the following:
 
 * The VM image is stored in `$HOME/.vagrant.d/boxes`. Just copy over this folder to other machines
-* Everything downloaded and installed inside the VM (CouchDB, JDK, Ruby, Gems, etc) are all cached with your host machine. So even if you delete the VM and re-create it, it won't download everything again. All this is present inside the `tmp` folder in RapidFTR (i.e. the folder where you cloned RapidFTR and ran vagrant up). Share this `tmp` folder with other machines
+* Everything downloaded and installed inside the VM (CouchDB, JDK, Ruby, Gems, etc) are all cached with your host machine. So even if you delete the VM and re-create it, it won't download everything again. All this is present inside the `tmp/vagrant` folder in RapidFTR (i.e. the folder where you cloned RapidFTR and ran vagrant up). Share this `tmp/vagrant` folder with other machines
 
 ## Managing the VM
 
