@@ -4,7 +4,11 @@ Rather than installing and running RapidFTR directly on your workstation/laptop/
 
 The development VM is run using [Vagrant](http://vagrantup.com/), which uses [VirtualBox](https://www.virtualbox.org/). It should work regardless of the OS you're running (Mac OS X, Linux, or Windows) so long as you have VirtualBox installed.
 
-Here are the instructions to get up and running.
+* [Getting Started](#getting-started)
+* [Sharing the Downloaded Files to others for quicker start](#sharing-downloaded-files)
+* [Managing the VM](#managing-the-vm)
+
+## Getting Started
 
 * Install [VirtualBox (version 4.2 or above)](https://www.virtualbox.org/)
 * Install [Vagrant (version 1.6 or above)](http://docs.vagrantup.com/v2/installation/index.html)
@@ -13,7 +17,7 @@ Here are the instructions to get up and running.
 * Run `git submodule init && git submodule update`
 * From the folder where you just cloned RapidFTR, run `vagrant up` to download and boot the VM.
   * Beware, the box file is large. It should only have to download once.
-  * The first time `vagrant up` is run the [Chef](http://www.opscode.com/chef/) recipes will be executed to provision the VM, this may take a lot of time.
+  * The first time `vagrant up` is run the [Chef](http://www.opscode.com/chef/) recipes will be executed to provision the VM. This involves downloading and installing CouchDB, Ruby, Java, etc, so it will take some time. But the good thing is, once they are downloaded, they are all cached in shared folders so you'll have much less d
   * Once that command completes, the VM is running, headless, in the background.
 * `vagrant ssh` to log into the VM. (You can do this from as many terminal windows as you like.)
 * `cd /vagrant`
@@ -22,9 +26,18 @@ Here are the instructions to get up and running.
 * CouchDB is automatically started on the VM and does not need to be started manually. It can be accessed from the standard port via a web browser on the host machine (http://localhost:5984/).
 * Shut down the server with Ctrl-C (or open a new terminal window, go to your working directory, and use `vagrant ssh` to open a new connection).
 
-When you're finished working on RapidFTR for a bit, you'll want to shut down the box.
+## Sharing Downloaded Files
 
-  * `vagrant suspend` will save the current running state of the machine. You can come back up from this with `vagrant resume`.
-  * `vagrant halt` will shut down the machine. You can come back up from this with `vagrant up`.
+Once you've got the VM up and provisioned in one machine, you don't really want to download everything again in another machine, especially in code jams! To quickly share the downloaded files across multiple machines, do the following:
 
-If you want to trash the VM completely (and recover disk space), use `vagrant destroy`. After doing this you'll need to download the box again to run it again.
+* The VM itself is stored in `$HOME/.vagrant.d/boxes`. Just copy over this folder to other machines
+* Everything downloaded and installed inside the VM (CouchDB, JDK, Ruby, Gems, etc) are all cached with your host machine. So even if you delete the VM and re-create it, it won't download everything again. All this is present inside the `tmp` folder in RapidFTR (i.e. in the host machine where you cloned RapidFTR). Share this `tmp` folder with other machines
+
+## Managing the VM
+
+* `vagrant halt` will shut down the machine. You can come back up from this with `vagrant up`.
+* `vagrant destroy` will completely destroy the machine. Next time you run vagrant up it will create a new VM
+* `vagrant provision` will run the Chef scripts again on the VM. This can be used when there are changes to the infrastructure, like Ruby/CouchDB upgrades, etc.
+
+* `vagrant up prod` will boot a Production quality VM - one that is a real replica of a Production RapidFTR server. This is good for testing real production deployments
+* Similarly, `vagrant halt prod`, `vagrant destroy prod`, `vagrant provision prod` will all work on the Production VM
