@@ -54,7 +54,7 @@ This will add all the seed data (users and form sections)
 `bundle exec rails server`
 
 * To start Solr (required for searching), run:
-`bundle exec rake sunspot:clean_start`
+`bundle exec rake search:clean_start`
 
 * To start the background scheduler, run:
 `bundle exec rake scheduler:restart`
