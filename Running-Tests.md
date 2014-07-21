@@ -2,7 +2,7 @@
 
 * Make sure Solr is running:
 
-        rake search:restart
+        rake sunspot:solr:start
 
 * Unit tests:
 
