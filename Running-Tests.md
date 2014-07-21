@@ -12,10 +12,15 @@
 
         # Prepare the cucumber environment to match production
         RAILS_ENV=cucumber bundle exec rake app:reset assets:precompile
+
         # Run headless tests
         RAILS_ENV=cucumber bundle exec rake cucumber:headless
+
         # Run browser tests
         RAILS_ENV=cucumber bundle exec rake cucumber:browser
+
+        # Run all
+        RAILS_ENV=cucumber bundle exec rake cucumber:all
 
 * We're having a few minor problems documented in [rapidftr/tracker#99](https://github.com/rapidftr/tracker/issues/99), any help is welcome. Until then, to run individual tests, use the long syntax:
 
