@@ -10,6 +10,8 @@ The development VM is run using [Vagrant](http://vagrantup.com/), which uses [Vi
 
 ## Getting Started
 
+**NOTE: ** We introduced `librarian-chef` recently, so you have to run `vagrant plugin install vagrant-librarian-chef` if you are facing Vagrantfile errors.
+
 * Install [VirtualBox (version 4.2 or above)](https://www.virtualbox.org/)
 * Install [Vagrant (version 1.6 or above)](http://docs.vagrantup.com/v2/installation/index.html)
 * Download RapidFTR Source Code:
