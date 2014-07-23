@@ -10,21 +10,32 @@ The development VM is run using [Vagrant](http://vagrantup.com/), which uses [Vi
 
 ## Getting Started
 
-**NOTE:** We introduced `librarian-chef` recently, so you have to run `vagrant plugin install vagrant-librarian-chef` if you are facing Vagrantfile errors.
+* Install:
+  * [VirtualBox (version 4.2 or above)](https://www.virtualbox.org/)
+  * [Vagrant (version 1.6 or above)](http://docs.vagrantup.com/v2/installation/index.html)
 
-* Install [VirtualBox (version 4.2 or above)](https://www.virtualbox.org/)
-* Install [Vagrant (version 1.6 or above)](http://docs.vagrantup.com/v2/installation/index.html)
-* Download RapidFTR Source Code:
- `git clone git://github.com/rapidftr/RapidFTR.git`
-* Run `git submodule init && git submodule update`
-* Run `vagrant plugin install vagrant-librarian-chef`
-* From the folder where you just cloned RapidFTR, run `vagrant up` to download and boot the VM.
+* Run:
+
+        # Download source code:
+        git clone git://github.com/rapidftr/RapidFTR.git
+        cd RapidFTR
+        git submodule update --init
+
+        # Start the VM
+        vagrant up
+
   * Beware, the box file is large. It should only have to download once.
   * The first time `vagrant up` is run the [Chef](http://www.opscode.com/chef/) recipes will be executed to provision the VM. This involves downloading and installing CouchDB, Ruby, Java, etc, so it will take some time. But the good thing is, once they are downloaded, they are all cached in shared folders so you'll have much less d
   * Once that command completes, the VM is running, headless, in the background.
-* `vagrant ssh` to log into the VM. (You can do this from as many terminal windows as you like.)
-* `cd /vagrant`
-* `rails server`
+  * **NOTE:** This may ask you to install some additional plugins, just follow the instructions on the screen and copy/paste whatever it tells you to do.
+
+* Once vagrant is up, login to the VM and start RapidFTR:
+
+        vagrant ssh
+        cd /vagrant
+        rake sunspot:solr:start
+        rails server
+
 * Once the Rails server is running on the VM the RapidFTR website can be accessed from the standard port via a web browser on the host machine (http://localhost:3000/)
 * CouchDB is automatically started on the VM and does not need to be started manually. It can be accessed from the standard port via a web browser on the host machine (http://localhost:5984/).
 * Shut down the server with Ctrl-C (or open a new terminal window, go to your working directory, and use `vagrant ssh` to open a new connection).
