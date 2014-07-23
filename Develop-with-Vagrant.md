@@ -15,6 +15,7 @@ The development VM is run using [Vagrant](http://vagrantup.com/), which uses [Vi
 * Download RapidFTR Source Code:
  `git clone git://github.com/rapidftr/RapidFTR.git`
 * Run `git submodule init && git submodule update`
+* Run `vagrant plugin install vagrant-librarian-chef`
 * From the folder where you just cloned RapidFTR, run `vagrant up` to download and boot the VM.
   * Beware, the box file is large. It should only have to download once.
   * The first time `vagrant up` is run the [Chef](http://www.opscode.com/chef/) recipes will be executed to provision the VM. This involves downloading and installing CouchDB, Ruby, Java, etc, so it will take some time. But the good thing is, once they are downloaded, they are all cached in shared folders so you'll have much less d
