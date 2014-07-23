@@ -14,7 +14,7 @@ The development VM is run using [Vagrant](http://vagrantup.com/), which uses [Vi
   * [VirtualBox (version 4.2 or above)](https://www.virtualbox.org/)
   * [Vagrant (version 1.6 or above)](http://docs.vagrantup.com/v2/installation/index.html)
 
-* Run:
+* Boot the VM:
 
         # Download source code:
         git clone git://github.com/rapidftr/RapidFTR.git
@@ -29,7 +29,7 @@ The development VM is run using [Vagrant](http://vagrantup.com/), which uses [Vi
   * Once that command completes, the VM is running, headless, in the background.
   * **NOTE:** This may ask you to install some additional plugins, just follow the instructions on the screen and copy/paste whatever it tells you to do.
 
-* Once vagrant is up, login to the VM and start RapidFTR:
+* Once the VM is up, login and start RapidFTR:
 
         vagrant ssh
         cd /vagrant
