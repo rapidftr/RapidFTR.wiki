@@ -20,4 +20,4 @@ One-time tasks such as generating an installer, etc **are not to be** delegated 
 1. A pull request is merged into rapidftr [master branch](https://github.com/rapidftr/RapidFTR/tree/master)
 2. The [Docker](https://registry.hub.docker.com/u/rapidftr/rapidftr/) build is triggered to build a docker image for the application.
 3. When docker is done building the image, it notifies the [Jenkins CI](https://ci.rapidftr.com/) using a configured web hook to start running the deployment pipeline
-4. When the CI pipeline runs to completion, it deploys to the configured nodes e.g. (https://dev.rapidftr.com)
+4. When the CI pipeline runs to completion, it deploys to the configured nodes e.g. https://dev.rapidftr.com
