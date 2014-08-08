@@ -9,6 +9,8 @@
 
 * [Travis-CI](https://travis-ci.org/rapidftr/RapidFTR) runs on every pull request, and directly marks the pull request as red/green
 * We merge only if the pull request is green
-* [Snap-CI](https://snap-ci.com/rapidftr/RapidFTR/) runs after merging, and handles deployments tasks such as deploying to Dev/Test/UAT, uploading APKs, etc
+* [Jenkins](https://ci.rapidftr.com) runs after merging, and handles deployments tasks such as deploying to Dev/Test/UAT, uploading APKs, etc
 
 One-time tasks such as generating an installer, etc **are not to be** delegated to the CI. Whenever a production release is made, generate the installer and upload it to the Releases folder, and be done with it.
+
+## Deployment Process
