@@ -15,7 +15,7 @@ One-time tasks such as generating an installer, etc **are not to be** delegated 
 
 ## Deployment Process
 
-![](rapidftr-deployment-process.png)
+![](images/rapidftr-deployment-process.png)
 
 1. Git Commit on the master branch i.e rapidftr/RapidFTR/master
 2. Docker Hub is notified of the changes to master and begins building a docker image
