@@ -17,7 +17,7 @@ One-time tasks such as generating an installer, etc **are not to be** delegated 
 
 ![](images/rapidftr-deployment-process.png)
 
-1. Git Commit on the master branch i.e rapidftr/RapidFTR/master
-2. Docker Hub is notified of the changes to master and begins building a docker image
-3. When docker is done building the image, it notifies the Jenkins CI using a configured web hook to start running the deployment pipeline
-4. If the CI pipeline runs to completion, the configured server will be updated with the latest docker image. i.e dev.rapidftr.com
+1. A pull request is merged into rapidftr [master branch](https://github.com/rapidftr/RapidFTR/tree/master)
+2. The [Docker](https://registry.hub.docker.com/u/rapidftr/rapidftr/) build is triggered to build a docker image for the application.
+3. When docker is done building the image, it notifies the [Jenkins CI](https://ci.rapidftr.com/) using a configured web hook to start running the deployment pipeline
+4. When the CI pipeline runs to completion, it deploys to the configured nodes e.g. (https://dev.rapidftr.com)
