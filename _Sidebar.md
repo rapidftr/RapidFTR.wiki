@@ -23,7 +23,7 @@
 
 ## Other Links
 * [Web](//github.com/rapidftr/RapidFTR/wiki)
-* [Android](//github.com/rapidftr/RapidFTR---Android/wiki)
+* [Android](//github.com/rapidftr/RapidFTR-Android/wiki)
 * [Infrastructure](//github.com/rapidftr/rapidftr-infrastructure/wiki)
 * [Guides](//github.com/rapidftr/guide/wiki)
 * [Wiki Organization](//github.com/rapidftr/RapidFTR/wiki/Wiki-Organization)
