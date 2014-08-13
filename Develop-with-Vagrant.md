@@ -28,7 +28,7 @@ The development VM is run using [Vagrant](http://vagrantup.com/), which uses [Vi
   * The first time `vagrant up` is run the [Chef](http://www.opscode.com/chef/) recipes will be executed to provision the VM. This involves downloading and installing CouchDB, Ruby, Java, etc, so it will take some time. But the good thing is, once they are downloaded, they are all cached in shared folders so you'll have much less d
   * Once that command completes, the VM is running, headless, in the background.
   * **NOTE:** This may ask you to install some additional plugins, just follow the instructions on the screen and copy/paste whatever it tells you to do.
-  * **NOTE:** If you feel the VM is very slow, install [vagrant-faster](http://github.com/rdsubhas/vagrant-faster): `vagrant plugin install vagrant-faster`
+  * **NOTE:** If you feel the VM is very slow, use [vagrant-faster](http://github.com/rdsubhas/vagrant-faster): `vagrant plugin install vagrant-faster`
 
 * Once the VM is up, login and start RapidFTR:
 
