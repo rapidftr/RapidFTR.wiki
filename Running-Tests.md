@@ -1,23 +1,23 @@
 # Running Tests
 
-* Make sure Solr is running:
+* Make sure Solr is running (it usually starts automatically when you boot Vagrant):
 
         rake sunspot:solr:start
 
 * Unit tests:
 
-        RAILS_ENV=test bundle exec rake spec
+        bundle exec rake spec
 
 * Cucumber tests:
 
-        # Run all
-        RAILS_ENV=cucumber bundle exec rake cucumber:all
+        # Run all cucumber tests
+        bundle exec rake cucumber:all
 
         # Run headless tests
-        RAILS_ENV=cucumber bundle exec rake cucumber:headless
+        bundle exec rake cucumber:headless
 
         # Run browser tests
-        RAILS_ENV=cucumber bundle exec rake cucumber:browser
+        bundle exec rake cucumber:browser
 
 ## Test Organization
 
