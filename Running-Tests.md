@@ -31,4 +31,4 @@ Tests are split into:
   * Cucumber Browser - These tests run Javascript (such as dropdowns, dialogs, etc), and thus need a running browser environment, in our case Firefox.
   * API Tests - These test the public JSON API
   * Related gems: Cucumber, Capybara, json_spec
-  * Related folders: `capybara_features/`
+  * Related folders: `features/`
