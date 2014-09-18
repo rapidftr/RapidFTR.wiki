@@ -22,6 +22,8 @@ The development VM is run using [Vagrant](http://vagrantup.com/), which uses [Vi
         git submodule update --init
 
         # Start the VM
+        vagrant plugin install vagrant-omnibus
+        vagrant plugin install vagrant-faster
         vagrant up
 
   * Beware, the box file is large. It should only have to download once.
