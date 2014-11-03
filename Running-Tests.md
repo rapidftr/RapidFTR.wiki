@@ -4,6 +4,10 @@
 
         rake sunspot:solr:start
 
+* Setup database and test environment:
+
+        rake app:reset
+
 * Unit tests:
 
         bundle exec rake spec
