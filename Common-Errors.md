@@ -24,13 +24,14 @@ On the command line, execute the command `couchdb`. This should start couchdb.
   * And choose what username and password you want to use.
   * If you instead see the "Sign-In" link at the bottom right, that means the username and password is already configured for your couchDB. Find out what it is!
 
-## no matches found:command-with[params]: 
+## No matches found : command-with[params]
 
-If you are using zshell in Mac, and if you face error 
-`zsh: no matches found:command-with[some,params]`
-1. Execute the command with quotes or by escaping square brackets. 
-`bundle exec rake 'db:create_couch_sysadmin[<desired-username>,<desired-password>]'` or like
-`bundle exec rake db:create_couch_sysadmin\[<desired-username>,<desired-password>\]`
+If you are using zshell in Mac, and if you face the error 
+`zsh: no matches found:command-with[some,params]` solve it by either of the following way.
+
+1. Execute the command with quotes or by escaping square brackets
+ * `bundle exec rake 'db:create_couch_sysadmin[<desired-username>,<desired-password>]'` or
+ * `bundle exec rake db:create_couch_sysadmin\[<desired-username>,<desired-password>\]`
 2. Unset NOMATCH in zsh : `unsetopt NOMATCH` (in zshrc or in shell)
 
 ## Once you have a username/password for CouchDB:
