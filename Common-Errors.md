@@ -30,8 +30,8 @@ If you are using zshell in Mac, and if you face the error
 `zsh: no matches found:command-with[some,params]` solve it by either of the following way.
 
 1. Execute the command with quotes or by escaping square brackets
- * `bundle exec rake 'db:create_couch_sysadmin[<desired-username>,<desired-password>]'` or
- * `bundle exec rake db:create_couch_sysadmin\[<desired-username>,<desired-password>\]`
+ * `bundle exec rake 'db:create_couch_sysadmin[<username>,<password>]'` or
+ * `bundle exec rake db:create_couch_sysadmin\[<username>,<password>\]`
 2. Unset NOMATCH in zsh : `unsetopt NOMATCH` (in zshrc or in shell)
 
 ## Once you have a username/password for CouchDB:
